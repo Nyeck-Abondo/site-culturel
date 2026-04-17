@@ -1,0 +1,128 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url(../Police/RobotoSlab-Regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lobster';
+    src: url(../Police/Lobster-Regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url(assets\Police\Jost-Italic-VariableFont_wght,Jost-VariableFont_wght\Jost-Italic-VariableFont_wght.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Anton';
+    src: url(../Police/Anton-Regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --back-g: #fefdfd;
+    --nav-color: #1b1b1b59;
+    --Text-color: rgb(243, 242, 241);
+    --Text-col-hovered: #fc6e20;
+
+    --Title-height: 5rem;
+    --card-width: 200px;
+    --card-height: 600px; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    background-color: var(--back-g);
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border: 10px;
+    font-family: 'Roboto';
+    font-weight: 700;
+    background-color: var(--nav-color);
+    padding: 0.4rem;
+    margin-bottom: 0.05rem;
+    position: fixed;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: aliceblue;
+    font-family: 'Lobster';
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: aliceblue;
+    padding: 0.8rem;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.nav-links li a:hover {
+    color: var(--Text-col-hovered);
+    background: aliceblue;
+}
+
+.btns{
+    display: flex;
+}
+
+.btn {
+    font-family: 'Roboto';
+    font-size: 15px;
+    border-style: none;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.8rem;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    background: var(--Text-col-hovered);
+    color: aliceblue;
+}
+
+header {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.1)), url(../Images/Danses-Patrimoniales-Ekang-SFE-.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    /*redimensionnement */
+    height: 30rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 7rem;
+
+}
