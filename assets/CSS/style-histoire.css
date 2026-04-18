@@ -1,0 +1,144 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url(../Police/RobotoSlab-Regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lobster';
+    src: url(../Police/Lobster-Regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url(assets\Police\Jost-Italic-VariableFont_wght,Jost-VariableFont_wght\Jost-Italic-VariableFont_wght.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Anton';
+    src: url(../Police/Anton-Regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*Definition des variables globales de style de la page*/
+:root {
+    --main-back-g: #F5F1ED;
+    --nav-color: #1b1b1b59;
+    --short-Card-btn-color: #38241A;
+    --short-card-btn-color-hovered: #f5f1ed;
+    
+    --Text-col-hovered: #662301;
+    --Area-color-hovered: #f5f1ed;
+    --Large-card-bg: #f3efe4;
+    --Title-height: 3.5rem;
+    --card-width: 420px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    background-color: var(--main-back-g);
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border: 10px;
+    font-family: 'Roboto';
+    font-weight: 700;
+    background-color: var(--nav-color);
+    padding: 0.4rem;
+    margin-bottom: 0.05rem;
+    position: fixed;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: var(--main-back-g);
+    font-family: 'Lobster';
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--main-back-g);
+    padding: 0.8rem;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.nav-links li a:hover {
+    color: var(--Text-col-hovered);
+    background: var(--Area-color-hovered);
+}
+
+.btns{
+    display: flex;
+}
+
+.btn {
+    font-family: 'Roboto';
+    font-size: 15px;
+    border-style: none;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.8rem;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    background: var(--Text-col-hovered);
+    color: aliceblue;
+}
+
+footer {
+    background: #38241A;
+    color: #f0f0f0;
+    padding-bottom: 1rem;
+    padding-left: 0.8rem;
+    padding-top: 2rem;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.fotter-section {
+    margin-bottom: 3rem;
+}
+
+.fotter-section ul li {
+    list-style: none;
+    padding-top: 1rem;
+}
+
+.fotter-section ul li a {
+    text-decoration: none;
+    color: #f0f0f0;
+}
+
+.icon-links {
+    display: flex;
+    gap: 1.5rem;
+}

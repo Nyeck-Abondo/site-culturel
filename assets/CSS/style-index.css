@@ -32,6 +32,8 @@
     --nav-color: #1b1b1b59;
     --short-Card-btn-color: #38241A;
     --short-card-btn-color-hovered: #f5f1ed;
+    --Text-color: #f0f0f0;
+    --text-presentation: #38241A;
     
     --Text-col-hovered: #662301;
     --Area-color-hovered: #f5f1ed;
@@ -53,7 +55,49 @@ body {
     overflow-x: hidden;
 }
 
-nav {
+/*Design de la barre de navigation native de la page web*/
+.main-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    height: 50px;
+
+    background-color: #f0f0f0;
+    border-radius: 10px;
+
+    padding: 0.4rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+
+    position: relative;
+    left: 15%;
+    top: -45px;
+    
+}
+
+.main-navigation ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-navigation ul li a{
+    text-decoration: none;
+    color: var(--text-presentation);
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+    padding-right: 3rem;
+    padding-left: 3rem;
+    transition: 0.5s;
+}
+
+.main-navigation ul li a:hover {
+    color: var(--Text-col-hovered);
+    background: var(--Area-color-hovered);
+    border-bottom: 5px solid #38241A;
+}
+
+.web-navigation {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -127,9 +171,6 @@ header {
     display: flex;
     align-items: center;
     flex-direction: column;
-    margin-bottom: 7rem;
-
-    clip-path: polygon(0% 0%, 100% 0, 100% 76%, 50% 100%, 0 75%);
 }
 
 header h3 {
@@ -165,6 +206,7 @@ header svg path {
 
     100% {
         stroke-dashoffset: 0;
+        fill: #f3efe4;
     }
 }
 
@@ -172,9 +214,8 @@ header svg path {
     text-align: center;
     margin: 0 0.2rem;
     font-weight: 700;
-    background-image: url(../Images/motif.svg);
+    background-image: url(../Images/footter-img.jpg);
     background-repeat: no-repeat;
-    background-image: url(../Images/motif.svg);
     background-size: cover;
     background-position: center;
     max-height: 25rem;
@@ -187,6 +228,7 @@ header svg path {
     padding-left: 4rem;
     padding-right: 1.2rem;
     font-size: clamp(10px, 16px, 17px);
+    overflow: hidden;
 }
 
 .pre-header h2 {
@@ -194,31 +236,35 @@ header svg path {
     top: 40%;
     font-family: 'Anton';
     font-size: 2.5rem;
-    color: var(--Text-color);
+    color: var(--text-presentation);
 }
 
 .presentation {
     text-align: justify;
-    height: 25rem;
-    margin-left: 0.8rem;
-    margin-right: 1.6rem;
-    margin-bottom: 100px;
-    border-radius: 5px;
+    height: 450px;
+    margin-bottom: 150px;
+    padding-left: 5rem;
+    padding-right: 5rem;
+    padding-top: 10rem;
+    background-color: rgba(102, 35, 1, 0.69) !important;
 
     display: grid;
     grid-template-columns: 1fr 1fr;
-    background: #f0f0f0;
+}
+
+.presentation .content {
+    background-color: #f0f0f0;
 }
 
 /*stylisqtion des gands titres*/
-.main-content h1 {
+.main-content h1 , .introduction h1{
     color: #38241A;
     font-size: 3.5rem;
     font-family: 'Anton';
     text-align: center;
 }
 
-.main-content > p {
+.main-content > p , .introduction > p{
     color: #964117;
     text-align: center;
     display: block;
@@ -233,17 +279,37 @@ header svg path {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    row-gap: 1rem;
+    
 }
 .card-container {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    margin-top: 100px;
+    margin-top: 10px;
+}
+
+.introduction-card {
+    height: auto !important;
+    border-radius: 0px !important;
+    margin-left: 5px !important;
+    margin-bottom: 0px !important;
+    position: relative;
+    bottom: -90px;
+}
+
+.special-card-01 {
+    height: auto !important;
+    min-width: 320px;
+}
+
+.special-card-02 {
+    height: auto !important;
+    min-width: 320px;
 }
 
 .card {
-    width: 420px;
+    width: 320px;
+    height: 400px;
     background-color: #f0f0f0;
     border-radius: 8px;
     overflow: hidden;
@@ -253,12 +319,18 @@ header svg path {
     background-color: var(--Large-card-bg);
 }
 
+.card-sp {
+    background-image: url(../Images/coutumes.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
 .introduction-card .card-content h3,  .introduction-card .card-content p{
-    color: #f0f0f0;
+    color: var(--text-presentation);
 }
 
 .introduction-card .card-content {
-    background: rgba(102, 35, 1, 0.69);
+    background: transparent;
 }
 
 .card:hover {
@@ -278,10 +350,6 @@ header svg path {
 .special-card-01 .card-content {
     background: rgba(102, 35, 1, 0.69);
 }
-
-
-
-
 
 .special-card-02 .card-content {
     background: rgba(102, 35, 1, 0.69);
@@ -350,13 +418,108 @@ header svg path {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15rem;
+    gap: 30rem;
     background-image: url(../Images/footter-img.jpg);
     clip-path: polygon(0% 0%, 50% 19%, 100% 0, 100% 100%, 0% 100%);
 }
 
 .pre-header svg {
     width: 100%;   
+}
+
+/*Customisation des slides de Galeries*/
+.galerie-section {
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide-container {
+    height: 400px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: start;
+}
+
+.slide-card {
+    width: 80px;
+    border-radius: 2rem;
+    background-size: cover;
+    cursor: pointer;
+    overflow: hidden;
+    margin: 0 10px;
+    display: flex;
+    align-items: flex-end;
+    transition: 3s cubic-bezier(.28, -0.03, 0, .99);
+    box-shadow: 0px 10px 30px -5px rgba(0, 0, 0, 0.8);
+}
+
+.slide-card > .slide-row {
+    color: var(--Text-color);
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.slide-card > .slide-row > .icon {
+    background: #223;
+    color: white;
+    border-radius: 50%;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+}
+
+.slide-card > .slide-row > .description {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 80px;
+    width: 520px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease;
+}
+
+.description p {
+    color: #b0b0ba;
+    padding-top: 5px;
+}
+
+.description h4 {
+    text-transform: uppercase;
+}
+
+input {
+    display: none;
+}
+
+input:checked + label {
+    width: 600px;
+}
+
+input:checked + label .description {
+    opacity: 1 !important;
+    transform: translate(0) !important;
+}
+
+.slide-card[for="c1"] {
+    background-image: url(../Images/palais-royal-chefferie-bulu.jpg);
+}
+
+.slide-card[for = "c2"] {
+    background-image: url(../Images/coutumes.jpg);
+}
+
+.slide-card[for = "c3"] {
+    background-image: url(../Images/Fang_Ngil_Berlin-01.jpg);
+}
+
+.slide-card[for = "c4"] {
+    background-image: url(../Images/Masque_à_quatre_visages-Fang.jpg);
 }
 
 /*Animation de scroll*/
