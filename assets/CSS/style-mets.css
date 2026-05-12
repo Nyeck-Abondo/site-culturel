@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: 'Lobster';
+    src: url(../Police/Lobster-Regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*Definition des variables globales de style de la page*/
+:root {
+    --main-back-g: #fdfcf8;
+    --nav-color: #111111e3;
+    --short-Card-btn-color: #38241A;
+    --short-card-btn-color-hovered: #f5f1ed;
+    
+    --Text-col-hovered: #662301;
+    --Area-color-hovered: #f5f1ed;
+    --Large-card-bg: #f3efe4;
+    --Title-height: 3.5rem;
+    --card-width: 420px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    background-color: var(--main-back-g);
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border: 10px;
+    font-family: 'Roboto';
+    font-weight: 700;
+    background-color: var(--nav-color);
+    padding: 0.4rem;
+    margin-bottom: 0.05rem;
+    position: fixed;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: var(--main-back-g);
+    font-family: 'Lobster';
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--main-back-g);
+    padding: 0.8rem;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.nav-links li a:hover {
+    color: var(--Text-col-hovered);
+    background: var(--Area-color-hovered);
+}
+
+.btns{
+    display: flex;
+}
+
+.btn {
+    font-family: 'Roboto';
+    font-size: 15px;
+    border-style: none;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.8rem;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    background: var(--Text-col-hovered);
+    color: aliceblue;
+}
+
+/*===================================
+*
+*STYLE DE LA PAGE EN GENERAL (PAGE D'HISTOIRE)
+*
+*======================================
+*/
+
+header {
+    width: 100%;
+    height: 98vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url(../Images/Elderly_women_cooking_traditiona…_202605102101.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header svg {
+    position: relative;
+    right: -20%;
+}
+
+.header-text {
+    margin-top: 2rem;
+}
+
+.header-text p {
+    color: #fff;
+    font-size: 1.2rem;
+    line-height: 2rem;
+    font-family: 'Poppins';
+    width: 60%;
+    text-align: center;
+    letter-spacing: 0.4rem;
+
+    position: relative;
+    right: -20%;
+}
+
+header a {
+    text-decoration: none;
+    text-align: center;
+    width: fit-content;
+    align-self: center;
+
+    padding: 1rem 2rem;
+    margin-top: 3rem;
+    background: #fff;
+    color: #5d3721;
+    font-size: 1.5rem;
+    font-family: 'Poppins';
+    font-weight: 700;
+
+    border-radius: 30px;
+    transition: 0.4s ease-in-out;
+}
+
+header a i {
+    font-size: 2rem;
+}
+
+header a:hover {
+    background: #a66139;
+    color: #fff;
+}
+
+/*===================================
+*
+*STYLE DES CARTES DEROULANTES DE LA PAGE
+* DE CUISINE
+*
+*======================================
+*/
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    width: 60%;
+    height: 48vh;
+
+    margin-top: 8rem;
+    background: #f4f2ef;
+
+    position: relative;
+    left: 2%;
+    border-radius: 5px;
+
+    overflow: hidden scroll;
+}
+
+.card-content {
+    height: 100%;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    padding-top: 1.2rem;
+}
+
+.card-content h4 {
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-size: 1.9rem;
+}
+
+.card-content p {
+    margin-top: 2rem;
+    font-weight: 400;
+    text-align: justify;
+    line-height: 1.5rem;
+}
+
+.card img {
+    border-radius: 50%;
+}
+
+/*style des boutons*/
+.card-button {
+    border: none;
+    font-size: 2.3rem;
+    margin-top: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+/*===================================
+*
+*STYLE DU FOOTER DE LA PAGE
+* DE CUISINE
+*
+*======================================
+*/
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    background: #080b12 !important;
+    color: #ffffff;
+    width: 100%;
+    height: 19rem;
+    padding-top: 1rem;
+    padding-left: 4rem;
+    margin-top: 7rem;
+}
+
+.fotter-section {
+    width: 300px;
+}
+
+.fotter-section p {
+    padding-top: 1rem;
+    line-height: 1.4rem;
+    padding-bottom: 1rem;
+    font-weight: 100;
+    color: #6a6b6c;
+}
+
+.fotter-section h4 {
+    color: #1daa98;
+}
+
+.fotter-section ul li a {
+    text-decoration: none;
+    color: #6a6b6c
+}
+
+.fotter-section ul li {
+    padding-top: 1rem;
+    font-family: Helvetica;
+    list-style: none;
+}
+
+.localisation h4{
+    color: #962F42 !important;
+}
+
+.about h4 {
+    color: #AF7D4A !important;
+}
+
+.fotter-section.article h4 {
+    color: #2A7384 !important;
+}
+
+.icons {
+    font-size: 1.6rem !important;
+    display: flex;
+    gap: 1.3rem;
+}
+
+.icons a {
+    color: #ffffff;
+}
+
+i:hover {
+    color: #AF7D4A;
+    cursor: pointer;
+}

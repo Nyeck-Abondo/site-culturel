@@ -55,7 +55,14 @@ body {
     overflow-x: hidden;
 }
 
-/*Design de la barre de navigation native de la page web*/
+/*============================================
+*
+*STYLE DE LA BARRE DE NAVIGATION DE LA LANDING
+* PAGE DU
+*SITE INTERNET
+*
+*=============================================
+*/
 .main-navigation {
     display: flex;
     justify-content: center;
@@ -158,38 +165,49 @@ body {
     color: aliceblue;
 }
 
-/*Customisation de l'entête de la page*/
+/*============================================
+*
+*STYLE DE L'ENTETE DE LA LANDING PAGE DU
+*SITE INTERNET
+*
+*=============================================
+*/
 header {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1)), url(../Images/qd.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url(../Images/Bulu_chief_ceremonial_audience_202605102132.jpeg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 
     /*redimensionnement */
-    height: 90vh;
+    height: 98vh;
     width: 100%;
     display: flex;
     align-items: center;
     flex-direction: column;
+    
+    position: relative;
 }
 
 header h3 {
     color: white;
     position: relative;
-    top: 8rem;
+    top: 14rem;
+    font-size: 1.5rem;
 }
 
 header svg {
     width: 100%;
+    max-width: 1200px;
+    height: auto;
     position: relative;
-    top: 7rem;
-    height: 5rem;
+    top: 12rem;
+    transform: translateY(-50%);
 }
 
 header svg path {
     fill: transparent;
     stroke: #ffffffc4;
-    stroke-width: 2px;
+    stroke-width: 1px;
     stroke-dasharray: 470;
     stroke-dashoffset: 470;
     animation: text-animation 3s ease-in-out 1 forwards;
@@ -206,10 +224,17 @@ header svg path {
 
     100% {
         stroke-dashoffset: 0;
-        fill: #f3efe4;
+        fill: #ffffffc4;
     }
 }
 
+/*============================================
+*
+*STYLE DU CORPS DE LA LANDING PAGE DU
+*SITE INTERNET
+*
+*=============================================
+*/
 .pre-header {
     text-align: center;
     margin: 0 0.2rem;
@@ -235,14 +260,14 @@ header svg path {
     position: relative;
     top: 40%;
     font-family: 'Anton';
-    font-size: 2.5rem;
+    font-size: 2.9rem;
     color: var(--text-presentation);
 }
 
 .presentation {
     text-align: justify;
     height: 450px;
-    margin-bottom: 150px;
+    margin-bottom: 20rem;
     padding-left: 5rem;
     padding-right: 5rem;
     padding-top: 10rem;
@@ -250,6 +275,7 @@ header svg path {
 
     display: grid;
     grid-template-columns: 1fr 1fr;
+    margin-top: 9rem;
 }
 
 .presentation .content {
@@ -265,7 +291,7 @@ header svg path {
 */
 #first-container {
     padding-top: 1.5rem;
-    display: block;
+    display: none;
     position: fixed;
     top: 0;
     left: 0;
@@ -389,7 +415,14 @@ header svg path {
     color: #ffffff;
 }
 
-/*stylisqtion des gands titres*/
+/*============================================
+*
+*STYLE DES GRANDSTITRES DE LA SECONDE PARTIE
+*DE LA LANDING PAGE DU
+*SITE INTERNET
+*
+*=============================================
+*/
 .main-content h1 , .introduction h1{
     color: #38241A;
     font-size: 3.5rem;
@@ -407,7 +440,13 @@ header svg path {
     position: relative;
 }
 
-/*style des cartes et conteneurs*/
+/*============================================
+*
+*STYLE DES CARTES DE LA LANDING PAGE DU
+*SITE INTERNET
+*
+*=============================================
+*/
 .introduction-card-container {
     display: flex;
     justify-content: center;
@@ -430,14 +469,25 @@ header svg path {
     bottom: -90px;
 }
 
-.special-card-01 {
-    height: auto !important;
-    min-width: 320px;
+.special-card-container {
+    margin-top: 9rem;
 }
 
-.special-card-02 {
-    height: auto !important;
-    min-width: 320px;
+.special-card {
+    width: 420px;
+    height: auto;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px #1b1b1b59;
+    margin: 20px;
+}
+
+
+.special-card img {
+    display: block;
+    height: auto;
+    width: 100%;
 }
 
 .card {
@@ -452,11 +502,6 @@ header svg path {
     background-color: var(--Large-card-bg);
 }
 
-.card-sp {
-    background-image: url(../Images/coutumes.jpg);
-    background-size: cover;
-    background-repeat: no-repeat;
-}
 
 .introduction-card .card-content h3,  .introduction-card .card-content p{
     color: var(--text-presentation);
@@ -478,21 +523,14 @@ header svg path {
 
 .card-content {
     padding: 16px;
+    margin: 0;
 }
 
-.special-card-01 .card-content {
+.special-card .card-content {
     background: rgba(102, 35, 1, 0.69);
 }
 
-.special-card-02 .card-content {
-    background: rgba(102, 35, 1, 0.69);
-}
-
-.special-card-01 .card-content h3, .special-card-01 .card-content p {
-    color: #f0f0f0;
-}
-
-.special-card-02 .card-content h3, .special-card-02 .card-content p {
+.special-card .card-content h3, .special-card .card-content p {
     color: #f0f0f0;
 }
 
@@ -523,19 +561,19 @@ header svg path {
     left: 40%;
 }
 
-.special-card-01 .Explore-btn {
+.special-card .Explore-btn {
     background-color: var(--short-Card-btn-color);
 }
 
-.special-card-02 .Explore-btn {
+.special-card .Explore-btn {
     background-color: var(--short-Card-btn-color);
 }
 
-.special-card-01 .Explore-btn:hover {
+.special-card .Explore-btn:hover {
     background-color: var(--short-card-btn-color-hovered);
 }
 
-.special-card-02 .Explore-btn:hover {
+.special-card .Explore-btn:hover {
     background-color: var(--short-card-btn-color-hovered);
 }
 
@@ -553,14 +591,20 @@ header svg path {
     justify-content: center;
     gap: 30rem;
     background-image: url(../Images/footter-img.jpg);
-    clip-path: polygon(0% 0%, 50% 19%, 100% 0, 100% 100%, 0% 100%);
 }
 
 .pre-header svg {
     width: 100%;   
 }
 
-/*Customisation des slides de Galeries*/
+/*============================================
+*
+*STYLE DES SLIDES DE GALERIE DE LA LANDING 
+*PAGE DU
+*SITE INTERNET
+*
+*=============================================
+*/
 .galerie-section {
     width: 100%;
     height: 80vh;
@@ -655,34 +699,77 @@ input:checked + label .description {
     background-image: url(../Images/Masque_à_quatre_visages-Fang.jpg);
 }
 
-/*Animation de scroll*/
+/*============================================
+*
+*STYLE DU FOOTER DE LA LANDING PAGE DU
+*SITE INTERNET
+*
+*=============================================
+*/
 
 footer {
-    background: #38241A;
-    color: #f0f0f0;
-    padding-bottom: 1rem;
-    padding-left: 0.8rem;
-    padding-top: 2rem;
-
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    background: #080b12 !important;
+    color: #ffffff;
+    width: 100%;
+    height: 19rem;
+    padding-top: 1rem;
+    padding-left: 4rem;
+    margin-top: 7rem;
 }
 
 .fotter-section {
-    margin-bottom: 3rem;
+    width: 300px;
 }
 
-.fotter-section ul li {
-    list-style: none;
+.fotter-section p {
     padding-top: 1rem;
+    line-height: 1.4rem;
+    padding-bottom: 1rem;
+    font-weight: 100;
+    color: #6a6b6c;
+}
+
+.fotter-section h4 {
+    color: #1daa98;
 }
 
 .fotter-section ul li a {
     text-decoration: none;
-    color: #f0f0f0;
+    color: #6a6b6c
 }
 
-.icon-links {
+.fotter-section ul li {
+    padding-top: 1rem;
+    font-family: Helvetica;
+    list-style: none;
+}
+
+.localisation h4{
+    color: #962F42 !important;
+}
+
+.about h4 {
+    color: #AF7D4A !important;
+}
+
+.fotter-section.article h4 {
+    color: #2A7384 !important;
+}
+
+.icons {
+    font-size: 1.6rem !important;
     display: flex;
-    gap: 1.5rem;
+    gap: 1.3rem;
+}
+
+.icons a {
+    color: #ffffff;
+}
+
+i:hover {
+    color: #AF7D4A;
+    cursor: pointer;
 }

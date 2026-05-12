@@ -1,9 +1,6 @@
-@font-face {
-    font-family: 'Roboto';
-    src: url(../Police/RobotoSlab-Regular.woff2);
-    font-weight: normal;
-    font-style: normal;
-}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 @font-face {
     font-family: 'Lobster';
@@ -12,24 +9,10 @@
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Jost';
-    src: url(assets\Police\Jost-Italic-VariableFont_wght,Jost-VariableFont_wght\Jost-Italic-VariableFont_wght.woff2);
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Anton';
-    src: url(../Police/Anton-Regular.woff2);
-    font-weight: normal;
-    font-style: normal;
-}
-
 /*Definition des variables globales de style de la page*/
 :root {
-    --main-back-g: #F5F1ED;
-    --nav-color: #1b1b1b59;
+    --main-back-g: #fdfcf8;
+    --nav-color: #111111e3;
     --short-Card-btn-color: #38241A;
     --short-card-btn-color-hovered: #f5f1ed;
     
@@ -113,32 +96,262 @@ nav {
     color: aliceblue;
 }
 
-footer {
-    background: #38241A;
-    color: #f0f0f0;
-    padding-bottom: 1rem;
-    padding-left: 0.8rem;
-    padding-top: 2rem;
+/*===================================
+*
+*STYLE DE LA PAGE EN GENERAL (PAGE D'HISTOIRE)
+*
+*======================================
+*/
 
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+header {
+    padding-top: 7rem;
+    background-image: url(../Images/Bulu_chief_ceremonial_audience_202605102132.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 98vh;
 }
 
-.fotter-section {
+header p {
+    padding-left: 15rem;
+    padding-right: 15rem;
+}
+p {
+    line-height: 2rem;
+    text-align: justify;
+}
+
+h1 {
+    font-size: 7rem;
+    font-family: 'Poppins';
+    font-weight: 700;
+    text-align: center;
+    padding-left: 9rem;
+    padding-right: 9rem;
+    line-height: 7rem;
+
+    color: #AF7D4A;
+}
+
+h3 {
+    font-size: 4rem;
+    text-align: center;
+    font-family: 'Poppins';
+    margin-top: 2.8rem;
+    margin-bottom: 2.8rem;
+    color: #AF7D4A;
+}
+/*===================================
+*
+*STYLE DES ORIGINES DE LA CULTURE
+*(PAGE D'HISTOIRE)
+*
+*======================================
+*/
+
+#origines-presentation {
+    padding-left: 15rem;
+    padding-right: 15rem;
+}
+
+#origines-presentation b {
+    color: #AF7D4A;
+}
+
+#origines-presentation img {
+    width: 100%;
     margin-bottom: 3rem;
 }
 
-.fotter-section ul li {
-    list-style: none;
+/*===================================
+*
+*STYLE DE L'ORGANISATION DE LA CULTURE
+*(PAGE D'HISTOIRE)
+*
+*======================================
+*/
+
+#organisation-societale {
+    padding-left: 15rem;
+    padding-right: 15rem;
+}
+
+#organisation-societale h3 {
+    color: #2A7384;
+}
+
+#organisation-societale b {
+    color: #2A7384;
+}
+
+#organisation-societale img {
+    width: 100%;
+}
+
+/*===================================
+*
+*STYLE DES CARTES VERS LES AUTRES ARTICLES
+*(PAGE D'HISTOIRE)
+*
+*======================================
+*/
+.other-articles {
+    padding-left: 15rem;
+    padding-right: 15rem;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    background: #1daa98;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 450px;
+    height: 250px;
+    border-radius: 10px;
+    margin-top: 3rem;
+    transition: 0.6s ease;
+}
+
+.card:hover {
+    transform: translateY(-30px);
+}
+
+.card img {
+    width: 150px;
+    position: relative;
+    right: -60%;
+}
+
+.card-content h4{
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.card-content {
+    position: relative;
+    top: -80%;
+    left: 10%;
+    padding-right: 49%;
+    line-height: normal;
+}
+
+.card-content p {
+    color: #fff;
+}
+
+.card a {
+    text-decoration: none;
+    position: relative;
+    top: -70%;
+    left: 10%;
+    background-color: #fff;
+    color: #1daa98;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 0.5rem;
+    padding-top: 0.5rem;
+
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+.card a:hover {
+    color: #fff;
+    background: #1cdbc1;
+}
+
+.card.tradition {
+    background: #AF7D4A;
+    transition: 0.6s ease-in-out;
+}
+
+.card.tradition .card-content {
+    position: relative;
+    top: 10%;
+}
+
+.card.tradition a {
+    position: relative;
+    top: 18%;
+    color: #AF7D4A;
+    transition: 0.4s ease-in-out;
+}
+
+.card.tradition:hover {
+    transform: translateY(-30px);
+}
+
+.card.tradition a:hover {
+    color: #fff;
+    background: #e99a4c;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    background: #080b12 !important;
+    color: #ffffff;
+    width: 100%;
+    height: 19rem;
     padding-top: 1rem;
+    padding-left: 4rem;
+    margin-top: 7rem;
+}
+
+.fotter-section {
+    width: 300px;
+}
+
+.fotter-section p {
+    padding-top: 1rem;
+    line-height: 1.4rem;
+    padding-bottom: 1rem;
+    font-weight: 100;
+    color: #6a6b6c;
+}
+
+.fotter-section h4 {
+    color: #1daa98;
 }
 
 .fotter-section ul li a {
     text-decoration: none;
-    color: #f0f0f0;
+    color: #6a6b6c
 }
 
-.icon-links {
+.fotter-section ul li {
+    padding-top: 1rem;
+    font-family: Helvetica;
+    list-style: none;
+}
+
+.localisation h4{
+    color: #962F42 !important;
+}
+
+.about h4 {
+    color: #AF7D4A !important;
+}
+
+.fotter-section.article h4 {
+    color: #2A7384 !important;
+}
+
+.icons {
+    font-size: 1.6rem !important;
     display: flex;
-    gap: 1.5rem;
+    gap: 1.3rem;
+}
+
+.icons a {
+    color: #ffffff;
+}
+
+i:hover {
+    color: #AF7D4A;
+    cursor: pointer;
 }
