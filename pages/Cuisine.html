@@ -6,6 +6,7 @@
     <title>Document</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../assets/CSS/style-mets.css">
+    
 </head>
 <body>
     <nav>
@@ -49,14 +50,60 @@
             <p>Ces plats n'attendent que vous !</p>
         </div>
         
-        <a href=""><i class="fa-solid fa-bowl-rice"></i> Commencez votre aventure</a>
+        <a href="mets.html"><i class="fa-solid fa-bowl-rice"></i> Commencez votre aventure</a>
     </header>
 
     <main>
+
+        <section id="first-container">
+            <div class="container" id="container">
+                <!-- formulaire d'inscription-->
+                <div class="form-container sign-up-container">
+                    <form action="#">
+                        <h1>Inscrivez vous</h1>
+                        <div class="social-container">
+                            <a href="https://www.instagram.com/ny_maelstrom/" class="social"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="social"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                        <span >utilisez votre e-mail</span>
+                        <input type="text" placeholder="nom">
+                        <input type="email" placeholder="moi@bulucult.com">
+                        <input type="password" placeholder="XXXXX-XXXXX">
+                        <button>S'enregistrer</button>
+                    </form>
+                </div>
+
+                <i class="fa-solid fa-xmark" id="close-form"></i>
+
+                <div class="overlay-container">
+                        <p>Bienvenue à vous !</p>
+                        <p>Vous avez déjà un compte ?</p>
+                        <button>Se Connecter</button>
+                    </div>
+            </div>
+           
+        </section>
+
         <section class="food-section">
 
             <!--Formes decoratives-->
+            <svg width="400px" height="400px" class="decoration deco-01">
+                <circle cx="200" cy="200" r="200"></circle>
+            </svg>
+
+            <svg width="300px" height="300px"  class="decoration deco-02">
+                <circle cx="150" cy="150" r="150"></circle>
+            </svg>
+            <svg width="400px" height="400px" class="decoration deco-03">
+                <circle cx="200" cy="200" r="200"></circle>
+            </svg>
+            <svg width="300px" height="300px" class="decoration deco-04">
+                <circle cx="150" cy="150" r="150"></circle>
+            </svg>
             
+            <!-- CONTENEUR DE CARTE PRINCIPAL-->
             <div class="card-container">
                 <div class="card" id="card-food01">
                     <div class="card-content">
@@ -68,47 +115,112 @@
                             encore tiède pour qu’il soit élastique et compact.
                         </p>
 
-                        <h4>Recette (pour 4 personnes)</h4>
-
-                        <p>Ingrédients: </p>
-                        <ul>
-                            <li>8-10 plantains (mélange de verts/non mûrs et à peine jaunis/semi-mûrs – le secret du bon ntouba).</li>
-                            <li>Eau pour la cuisson.</li>
-                        </ul>
-
-                        <button type="button" class="card-button">
-                            <i class="fa-solid fa-arrow-right-from-bracket"></i>
-                        </button>
+                        <a href="mets.html">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
                         
                     </div>
+
                     <img src="../assets/Images/ntouba ekon.jpg" alt="">
                 </div>
-                <div class="card" id="card-food02">
-                    <div class="card-content">
-                        <h4></h4>
-                        <p></p>
-                        <button type="button" class="card-button">
-                            <i class="fa-solid fa-arrow-right-from-bracket"></i>
-                        </button>
-                    </div>
-                    <img src="" alt="">
+
+                <h1>Les <span>mets</span> les plus appréciés</h1>
+
+                <h1 class="inline-card-title">Les mets des Grandes <span>occasions</span></h1>
+
+                <!-- PERSONNALISATION DE LA ZONE DU MILIEU-->
+                <div class="inline-card-container">
+
+                    <!--SLIDER DE CARTES POUR LA PRESENTATION DES METS TRADITIONNELS-->
+                    <div class="inline-slider-card">
+                        <div class="card" id="card-food02">
+                            <img src="../assets/Images/namgwon.jpg" alt="">
+                            <div class="card-content">
+                                <h4>Nnam owondo / Nnam ngon</h4>
+                                <p>
+                                    Mets festif et nourrissant, souvent préparé pour les grandes occasions (Noël, mariages, funérailles, visites importantes). C’est un plat 
+                                    « de prestige » chez les Beti-Bulu. Le Nnam ngon utilise des graines de courge (pistaches), le Nnam owondo des arachides grillées.
+                                </p>
+                                <a href="mets.html">Explorez</a>
+                            </div>
+                        </div>
+
+                        <div class="card" id="card-food03">
+                            <img src="../assets/Images/kpwem.jpg" alt="">
+                            <div class="card-content">
+                                <h4>Kpwem</h4>
+                                <p>
+                                    Plat quotidien très nourrissant des Beti-Bulu. Préparé avec les feuilles de manioc (abondantes dans la forêt équatoriale). Version 
+                                    « sans sel » traditionnelle, souvent pour les repas familiaux ou les jours de jeûne. Accompagné de manioc bouilli ou macabo. Symbole
+                                    de la cuisine « feuilles » de la forêt.
+                                </p>
+                                <a href="mets.html">Explorez</a>
+                            </div>
+                        </div>
+
+                        <div class="card" id="card-food04">
+                            <img src="../assets/Images/Le-Nkonda-pain-de-manioc-à-la-pâte-d’arachide-16.png" alt="">
+                            <div class="card-content">
+                                <h4>Ndomba de pangolin</h4>
+                                <p>
+                                    Chez les Bulu du Sud (Ebolowa, Sangmélima, Ambam…), la viande de pangolin est considérée comme un mets de prestige et de chasse.
+                                    C’est un plat « noble » qui valorise le savoir-faire de la femme qui le cuisine. Il est très relevé  et s’accompagne 
+                                    obligatoirement de ntuba ékon (plantain pilé).
+                                </p>
+                                <a href="mets.html">Explorez</a>
+                            </div>
+                        </div>
+
+                        <div class="card" id="card-food06">
+                            <img src="../assets/Images/Mendip me zoñ.png" alt="">
+                            <div class="card-content">
+                                <h4>Ndomba de pangolin</h4>
+                                <p>
+                                    Chez les Bulu du Sud (Ebolowa, Sangmélima, Ambam…), la viande de pangolin est considérée comme un mets de prestige et de chasse.
+                                    C’est un plat « noble » qui valorise le savoir-faire de la femme qui le cuisine. Il est très relevé  et s’accompagne 
+                                    obligatoirement de ntuba ékon (plantain pilé).
+                                </p>
+                                <a href="mets.html">Explorez</a>
+                            </div>
+                        </div>
+
+                        <div class="card" id="card-food07">
+                            <img src="../assets/Images/ntouba ekon.jpg" alt="">
+                            <div class="card-content">
+                                <h4>Ndomba de pangolin</h4>
+                                <p>
+                                    Chez les Bulu du Sud (Ebolowa, Sangmélima, Ambam…), la viande de pangolin est considérée comme un mets de prestige et de chasse.
+                                    C’est un plat « noble » qui valorise le savoir-faire de la femme qui le cuisine. Il est très relevé  et s’accompagne 
+                                    obligatoirement de ntuba ékon (plantain pilé).
+                                </p>
+                                <a href="mets.html">Explorez</a>
+                            </div>
+                        </div>
+                    </div>                  
                 </div>
-                <div class="card" id="card-food03">
-                    <div class="card-content">
-                        <h4>Mendip me zoñ</h4>
-                        <p>
-                            Boisson traditionnelle Bulu, très appréciée dans le Sud (Ebolowa, Sangmélima). On l’offre aux invités de marque pour exprimer l’amitié
-                            et l’hospitalité. On la consomme pendant les longues palabres (discussions villageoises), le matin ou le soir. Les femmes qui viennent 
-                            d’accoucher en boivent pour « nettoyer l’utérus ». C’est aussi une boisson détox (brûle-graisse, régule le sucre, aide à la digestion). 
-                            Goût légèrement amer.
-                        </p>
-                        <button type="button" class="card-button">
-                            <i class="fa-solid fa-arrow-right-from-bracket"></i>
-                        </button>
+
+                <!-- PERSONNALISATION DE LA ZONE POUR LES BOISSONS-->
+                <div class="Last-card-container">
+                    <h1>Des <span>recettes</span> de boissons aux vertues <span>inconstestables</span></h1>
+
+                    <div class="card" id="card-food05">
+                        <div class="card-content" id="card-content05">
+                            <h4>Mendip me zoñ</h4>
+                            <p>
+                                Boisson traditionnelle Bulu, très appréciée dans le Sud (Ebolowa, Sangmélima). On l’offre aux invités de marque pour exprimer l’amitié
+                                et l’hospitalité. On la consomme pendant les longues palabres (discussions villageoises), le matin ou le soir. Les femmes qui viennent 
+                                d’accoucher en boivent pour « nettoyer l’utérus ». C’est aussi une boisson détox (brûle-graisse, régule le sucre, aide à la digestion). 
+                                Goût légèrement amer.
+                            </p>
+                            <button type="button" id="card-button">
+                                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                            </button>
+                        </div>
+                        <img src="../assets/Images/Mendip me zoñ.png" alt="">
+
                     </div>
-                    <img src="../assets/Images/Mendip me zoñ.jpg" alt="">
-                    
                 </div>
+                
             </div>
         </section>
     </main>
@@ -149,5 +261,6 @@
         </div>
     </footer>
 
+    <script src="../assets/JS/index.js" defer></script>
 </body>
 </html>

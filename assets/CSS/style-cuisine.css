@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: 'Lobster';
+    src: url(../Police/Lobster-Regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*Definition des variables globales de style de la page*/
+:root {
+    --main-back-g: #fdfcf8;
+    --nav-color: #111111e3;
+    --short-Card-btn-color: #38241A;
+    --short-card-btn-color-hovered: #f5f1ed;
+    
+    --Text-col-hovered: #662301;
+    --Area-color-hovered: #f5f1ed;
+    --Large-card-bg: #f3efe4;
+    --Title-height: 3.5rem;
+    --card-width: 420px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    background-color: var(--main-back-g);
+    overflow-x: hidden;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border: 10px;
+    font-family: 'Roboto';
+    font-weight: 700;
+    background-color: var(--nav-color);
+    padding: 0.4rem;
+    margin-bottom: 0.05rem;
+    position: fixed;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: var(--main-back-g);
+    font-family: 'Lobster';
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--main-back-g);
+    padding: 0.8rem;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.nav-links li a:hover {
+    color: var(--Text-col-hovered);
+    background: var(--Area-color-hovered);
+}
+
+.btns{
+    display: flex;
+}
+
+.btn {
+    font-family: 'Roboto';
+    font-size: 15px;
+    border-style: none;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.8rem;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    background: var(--Text-col-hovered);
+    color: aliceblue;
+}
+
+/*===================================
+*
+*STYLE DE LA PAGE EN GENERAL (PAGE D'HISTOIRE)
+*
+*======================================
+*/
+
+header {
+    height: 95vh;
+    background-color: #090909f6;
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    width: 70em;
+}
+
+.header-title {
+    position: relative;
+    color: wheat;
+    top: -4.5rem;
+}
+
+.header-title h1 {
+    font-size: 4.1rem;
+    font-family: 'Poppins';
+    font-weight: 700;
+    text-align: left;
+    width: 95%;
+    padding-left: 3rem;
+}
+
+.header-title p {
+    letter-spacing: 0.4rem;
+    font-size: 1rem;
+    text-align: left;
+    width: 80%;
+    padding-left: 3rem;
+}
+
+.navigation-inner a {
+    text-decoration: none;
+    color: #a66139;
+    background: wheat;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-size: 1.5rem;
+
+    border: none;
+    border-radius: 30px;
+
+    position: relative;
+    top: 3rem;
+    right: -3rem;
+}
+
+.navigation-inner {
+    display: flex;
+    gap: 2rem;
+}
+
+/*===================================
+*
+*STYLE DES SECTIONS DE NOURRITURES
+*
+*======================================
+*/

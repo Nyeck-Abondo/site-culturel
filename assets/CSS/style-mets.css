@@ -36,6 +36,10 @@ body {
     overflow-x: hidden;
 }
 
+body::-webkit-scrollbar {
+    display: none;
+}
+
 nav {
     display: flex;
     justify-content: space-between;
@@ -164,6 +168,139 @@ header a:hover {
     color: #fff;
 }
 
+/*============================================
+*
+*STYLE DU FORMULAIRE DE LA LANDING PAGE DU
+*SITE INTERNET
+*
+*=============================================
+*/
+#first-container {
+    padding-top: 1.5rem;
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 150;
+    height: 100vh;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    height: 400px;
+    width: 60%;
+    background: #c65923;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    box-shadow: 2px 2px 2px 2px #b9bbbc;
+    border-radius: 10px;
+    position: relative;
+    left: 25%;
+    top: 25%;
+}
+
+.form-container {
+    display: flex;
+    background: #ffffff;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 50%;
+    border: none;
+}
+
+.social-container i {
+    font-size: 1.5rem;
+    color: #080b12;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-container input {
+    display: inline-block;
+    background: #dcdcdc;
+    border:  none;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 1rem;
+    border-radius: 5px;
+    width: 80%;
+}
+
+.overlay-container {
+    position: relative;
+    padding-top: 5rem;
+    width: 50%;
+    color: #ffffff;
+
+    font-size: 2.1rem;
+    font-weight: 700;
+}
+
+.form-container + i {
+    color: #ffffff;
+    font-size: 2rem;
+    position: absolute;
+    right: 1.2rem;
+    top: 1.2rem;
+    transition: 0.2s ease-in;
+    z-index: 12;
+}
+
+.form-container + i:hover {
+    font-size: 2.5rem !important;
+    color: #e37b47 !important;
+}
+
+.overlay-container p + p {
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-top: 1rem;
+}
+
+.overlay-container button {
+    margin-top: 1.5rem;
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-radius: 5px;
+    background: transparent;
+    border: 2px solid #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: 0.6s ease-in-out;
+}
+
+.overlay-container button:hover {
+    background: #ffffff;
+    border: none;
+    color: #662301;
+}
+
+.form-container button {
+    margin-top: 1.5rem;
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: 0.6s ease-in-out;
+}
+
+.form-container button:hover{
+    background: #2DD4BF;
+    color: #ffffff;
+}
+
 /*===================================
 *
 *STYLE DES CARTES DEROULANTES DE LA PAGE
@@ -178,19 +315,83 @@ header a:hover {
     flex-wrap: wrap;
 }
 
+.inline-card-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    background: #38241A;
+    animation: reveal linear both;
+    animation-timeline: view();
+}
+
+.Last-card-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.Last-card-container h1 {
+    width: 80% !important;
+    text-align: center;
+    animation: reveal linear both;
+    animation-timeline: view();
+}
+
+.inline-slider-card .card {
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    height: 550px;
+    padding-right: 1.5rem !important;
+    padding-left: 1.5rem !important;
+    
+    flex: none;
+    z-index: 2;
+    animation: reveal linear both;
+    animation-timeline: view();
+    scroll-snap-align: start;
+}
+
 .card {
     display: flex;
     width: 60%;
     height: 48vh;
 
     margin-top: 8rem;
+    padding-right: 2.4rem;
     background: #f4f2ef;
 
     position: relative;
     left: 2%;
     border-radius: 5px;
 
-    overflow: hidden scroll;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.card.active {
+    overflow: visible;
+    transition: 0.8s ease-in-out;
+}
+
+.card.active img {
+    position: relative !important;
+    bottom: 200px;
+    transition: 0.8s ease-in-out;
+}
+
+.card.inactive {
+    overflow: hidden;
+    height: 48vh;
+    transition: height 0.8s ease-in-out;
+}
+
+.card::-webkit-scrollbar {
+    display: none;
 }
 
 .card-content {
@@ -213,16 +414,353 @@ header a:hover {
     line-height: 1.5rem;
 }
 
-.card img {
-    border-radius: 50%;
+.card-content ul, .card-content ol {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
 }
 
+.inline-slider-card .card img {
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    align-self: center;
+    margin-top: 1.5rem;
+}
+
+.inline-slider-card .card h4 {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.inline-slider-card .card p {
+    margin-top: 0.2rem;
+    text-align: center;
+}
+
+.inline-card-container .card a {
+    background-color: #a66139;
+    text-decoration: none;
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #fff;
+
+    padding-left: 2.8rem;
+    padding-right: 2.8rem;
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+
+    position: relative;
+    left: 25%;
+    bottom: -10%;
+
+    border-radius: 7px;
+    transition: 0.4s ease-in-out;
+}
+
+.inline-card-container .card a:hover {
+    color: #5d3721;
+    background-color: #fff;
+}
+
+.inline-card-title {
+    width: 100% !important;
+    text-align: center;
+    font-size: 7rem !important;
+    position: relative;
+    top: 11rem;
+    z-index: 2;
+    margin-top: 2rem !important;
+}
+
+span {
+    color: #AF7D4A;
+}
+
+.card img {
+    border-radius: 50%;
+    height: 320px;
+    width: 320px;
+    object-fit: cover;
+    align-self: center;
+}
+
+.card-container h1 {
+    display: inline-block;
+    font-size: 5rem;
+    font-family: 'Poppins';
+    font-weight: 700;
+    width: 35%;
+    margin-top: 8rem;
+}
+
+/*Animation des cartes*/
+
 /*style des boutons*/
-.card-button {
+#card-button {
     border: none;
     font-size: 2.3rem;
     margin-top: 1rem;
     margin-bottom: 1.2rem;
+}
+/*design et animation des cartes de nourritures*/
+
+#card-food01 {
+    position: relative;
+    left: -1.5%;
+    overflow: hidden !important;
+    animation: lateral-slide-right linear both;
+    animation-timeline: view();
+}
+
+#card-food01 a {
+    text-decoration: none;
+    color: #fff;
+    background: #5d3721;
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-radius: 50%;
+
+    position: relative;
+    top: 5%;
+    transition: 0.4s ease-in-out;
+}
+
+#card-food01 + h1 {
+    position: relative !important;
+    animation: lateral-slide-left linear both;
+    animation-timeline: view();
+}
+
+#card-food01 a:hover {
+    color: #5d3721;
+    background-color: #fff;
+}
+
+#card-food05 {
+    padding-left: 2rem;
+    animation: reveal linear both;
+    animation-timeline: view();
+}
+
+/*===================================
+*
+*STYLE DU SLIDER DE CARTES DE 
+*LA PAGE DE CUISINE
+*
+*======================================
+*/
+
+.inline-slider-card {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    margin: 0 auto;
+
+    flex-wrap: nowrap;
+    z-index: 2;
+    overflow-x: scroll;
+    gap: 30px;
+    top: 15%;
+    
+    width: 90vw;
+    scroll-behavior: smooth;
+    anchor-name: --slider;
+    scroll-behavior: x mandatory;
+}
+
+.inline-slider-card::scroll-button(right) {
+    content: '→';
+    border: none;
+    background-color: #AF7D4A;
+    font-family: 'Consolas';
+    font-size: 4rem;
+    font-weight: 700;
+    color: white;
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    cursor: pointer;
+    z-index: 100;
+
+    position: fixed;
+    position-anchor: --slider;
+    position-area: right center;
+    translate: -50%;
+}
+
+.inline-slider-card::scroll-button(left) {
+    content: '←';
+    border: none;
+    background-color: #AF7D4A;
+    font-family: Consolas;
+    font-size: 4rem;
+    font-weight: 700;
+    color: white;
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --slider;
+    position-area: left center;
+    z-index: 100;
+    translate: 50%;
+    
+}
+
+.inline-slider-card::-webkit-scrollbar {
+    display: none;
+}
+
+/*BOUTONS DU SLIDER DE CARTES*/
+#slide-left{
+    border: none;
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    font-size: 2.3rem;
+
+    position: relative;
+    left: 19rem;
+    top: 7rem;
+
+    background-color: #AF7D4A;
+    z-index: 5;
+}
+
+#slide-rigth{
+    border: none;
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    font-size: 2.3rem;
+
+    position: relative;
+    left: -22rem;
+    top: 7rem;
+
+    background-color: #AF7D4A;
+    z-index: 6;
+}
+
+/*===================================
+*
+*STYLE DES DECORATIONS FLOTTANTES DE 
+*LA PAGE DE CUISINE
+*
+*======================================
+*/
+
+.decoration {
+    fill: #a66139;
+    position: absolute;
+    z-index: -15;
+}
+
+.deco-01 {
+    top: 90vh;
+    left: -80px;
+    animation: deco-animation-01 2.1s ease-in-out 1s infinite alternate forwards running;
+}
+
+.deco-02 {
+    top: 200vh;
+    right: -80px;
+    animation: deco-animation-02 3.5s ease 0.4s infinite alternate forwards;
+}
+
+.deco-03 {
+    top: 140vh;
+    right: 50%;
+    animation: deco-animation-03 3.5s ease-in 0.2s infinite alternate forwards;
+}
+
+.deco-04 {
+    top: 230vh;
+}
+
+/*==============================================
+*
+*ANIMATIONS GENERALES DE LA PAGE DE CUISINE
+*
+*===============================================
+*/
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(150px);
+    }
+    45% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes lateral-slide-right {
+    from {
+        left: -19%;
+        opacity: 0.3;
+    }
+    45% {
+        opacity: 1;
+        left: -1.5%;
+    }
+}
+
+@keyframes lateral-slide-left {
+    from {
+        left: 20%;
+    }
+    45% {
+        left: 0%;
+    }
+}
+
+@keyframes deco-animation-01 {
+    form {
+        top: 90vh;
+        left: -80px;
+    }
+    to {
+        top: 100vh;
+        left: -150px;
+        transform: rotate(35deg);
+        transform: translateX(-150px);
+        transform: translateY(70px);
+    }
+}
+
+
+
+@keyframes deco-animation-02 {
+    from {
+        top: 200vh;
+        right: -80px;
+    }
+    to {
+        top: 150vh;
+        transform: rotate(65deg);
+        transform: translateX(160px);
+    }
+}
+
+@keyframes deco-animation-03 {
+    form {
+        top: 140vh;
+        right: 50%;
+    }
+    to {
+        top: 190vh;
+        transform: rotate(65deg);
+        transform: translateX(160px);
+    }
 }
 
 /*===================================
