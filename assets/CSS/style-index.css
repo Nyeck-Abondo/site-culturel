@@ -28,7 +28,7 @@
 
 /*Definition des variables globales de style de la page*/
 :root {
-    --main-back-g: #F5F1ED;
+    --main-back-g: #fff;
     --nav-color: #1b1b1b59;
     --short-Card-btn-color: #38241A;
     --short-card-btn-color-hovered: #f5f1ed;
@@ -186,6 +186,11 @@ header {
     flex-direction: column;
     
     position: relative;
+}
+
+.wave {
+    clip-path: url(#wave-clip);
+    background: #000;
 }
 
 header h3 {

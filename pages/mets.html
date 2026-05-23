@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../assets/CSS/style-cuisine.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="../assets/JS/mets.js" defer></script>
     <title>Document</title>
 </head>
 <body>
@@ -40,125 +41,296 @@
                 </a>
 
                 <a href="#">
-                    <i class="fa-solid fa-bowl-rice"></i> Les recettes phares
+                    <i class="fa-solid fa-utensils"></i> Les recettes phares
                 </a>
             </div>
         </div>
     </header>
 
-    <section class="recepir">
-        <div class="card">
-            <img src="../assets/Images/kpwem.jpg" alt="">
-            <div class="card-content">
-                <h4></h4>
-                <p></p>
-                <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ul>
+    <section class="main-content">
+        <aside>
+            <a href="#recipe1">Kwem</a>
+            <a href="#recipe2">Nkonda</a>
+            <a href="#recipe3">Mendip me zoñ</a>
+            <a href="#recipe4">ntouba ekon</a>
+            <a href="#recipe5">Nnam owondo</a>
+        </aside>
 
-                <p></p>
-                <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ol>
+        <section class="recepies">
+
+            <!--Formes decoratives-->
+            <svg width="400px" height="400px" class="decoration deco-01">
+                <circle cx="200" cy="200" r="200"></circle>
+            </svg>
+
+            <svg width="300px" height="300px"  class="decoration deco-02">
+                <circle cx="150" cy="150" r="150"></circle>
+            </svg>
+            <svg width="400px" height="400px" class="decoration deco-03">
+                <circle cx="200" cy="200" r="200"></circle>
+            </svg>
+            <svg width="300px" height="300px" class="decoration deco-04">
+                <circle cx="150" cy="150" r="150"></circle>
+            </svg>
+
+            <div class="slide-container" id="recipe1">
+                <img src="../assets/Images/kpwem.png" alt="">
+                <div class="vertical-row"></div>
+                <div class="slide-content">
+                    <h4>Le Mbwam Pkwem</h4>
+                    <p>
+                        Le Mbwam Pkwem ou Mboam Kpwem qui veut dire le « mets de feuilles 
+                        de manioc » est un mets du terroir Ekang au sein duquel le manioc 
+                        est à la base de l’alimentation. Très apprécier de tous, c'est un
+                        plat très apprécié du peuple Bulu, largement retrouvé aujourd'hui
+                        dans les autres territoires, tant son gout et sa texture sont attrayantes.
+                    </p> 
+                    <button type="button" id="btn01"><i class="fa-solid fa-utensils"></i> Lire plus</button>
+                </div>
+
+                <div id="recipie01-content">
+                    <div id="ingredient01">
+                        <h4>
+                            <i class="fa-solid fa-jar-wheat"></i>
+                            <p>Ingrédients</p>
+                        </h4>
+                        <ul>
+                            <li>Feuilles fraîches de manioc, noix de palme, écrevisses, piment, sel.</li>
+                            <li>Manioc en tubercule ou bâtons de manioc pour accompagnement.</li>
+                            <li>Pâte d’arachides ou arachides écrasées, condiments traditionnels ou persil camerounais.</li>
+                            <li>feuilles de bananiers pour l'emballage</li>
+                        </ul>
+                    </div>
+
+                    <div id="preparation01">
+                        <h4>
+                            <i class="fa-solid fa-mortar-pestle"></i>
+                            <p>Préparation</p>
+                        </h4>
+                        <p></p>
+                        <ul>
+                            <li>Se proccurer des feuilles de manioc</li>
+                            <li>retirez les tiges de feuille de manioc</li>
+                            <li>Pilez les feuilles de manioc à l’aide d’un mortier.</li>
+                            <li>Une fois les feuilles de manioc pilées, les mettre dans une marmite avec un peu d’eau pour les faire cuire.</li>
+                            <li>Dans une autre marmite faire cuire les noix de palme, les piler légèrement pour en extraire la pulpe des noix. Réserver.</li>
+                            <li>
+                                Une fois les feuilles de manioc cuites, faire des boules en les essorant et déposer ces boules dans une assiette. Les boules doivent être débarrassées d’eau.
+                            </li>
+                            <li>
+                                Dans la marmite contenant la pulpe des noix, ajouter les boules de feuilles de manioc essorées, mettre du sel et remuer pour rendre le mélange homogène.
+                            </li>
+                            <li>Ajoutez au mélange précédent les écrevisses et remuer avec sa main jusqu’à homogénéité.</li>
+                        </ul>
+                    </div>
+
+                    <div id="cuisson01">
+                        <h4>
+                            <i class="fa-solid fa-fire-burner"></i>
+                            <p>Cuisson</p>
+                        </h4>
+                        <ul>
+                            <li>Mettre vos paquets dans une marmite et y ajouter un peu d’eau pour faire la cuisson à la vapeur.</li>
+                            <li>
+                                Une fois toute l’eau de la cuisson évaporée, la dernière étape consiste à assécher les paquets 
+                                en les déposant sur un grillage au-dessus des braises.
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+                
             </div>
-        </div>
+            <div class="slide-container" id="recipe2">
+                <img src="../assets/Images/Le-Nkonda-pain-de-manioc-à-la-pâte-d’arachide-16.png" alt="">
+                <div class="vertical-row"></div>
+                <div class="slide-content">
+                    <h4>Le Nkonda / Gateau de manioc rapé</h4>
+                    <p>
+                        Le nkonda est un pain de manioc râpé salé et incrusté de boulettes de pâte d’arachides puis cuite en 
+                        papillote dans des feuilles. Souvent les pains une fois cuits, sont posés sur le coin du feu pour les 
+                        assécher un peu et leur donner un peu de croustillant.
+                    </p>
+                    <button type="button" id="btn02"><i class="fa-solid fa-utensils"></i> Lire plus</button>
+                </div>
+                <div id="recipie02-content">
+                    <div id="ingredient02">
+                        <h4>
+                            <i class="fa-solid fa-jar-wheat"></i>
+                            <p>Ingrédients</p>
+                        </h4>
+                        <ul>
+                            <li>2 manioc de taille moyenne env 500g</li>
+                            <li>150 g de pâte d’arachides grillées</li>
+                            <li>1 cc de sel</li>
+                            <li>1 cs d’huile de palme rouge</li>
+                            <li>Des feuilles d’emballage (bananier ou autres)</li>
+                            <li>De la ficelle</li>
+                        </ul>
+                    </div>
 
-        <div class="card">
-            <img src="../assets/Images/Le-Nkonda-pain-de-manioc-à-la-pâte-d’arachide-16.png" alt="">
-            <div class="card-content">
-                <p></p>
-                <h4></h4>
-                <p></p>
-                <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ul>
+                    <div id="preparation02">
+                        <h4>
+                            <i class="fa-solid fa-mortar-pestle"></i>
+                            <p>Préparation</p>
+                        </h4>
+                        <ul>
+                            <li>Épluchez le manioc et râpez-le finement.</li>
+                            <li>Ajoutez l’huile de palme rouge et le sel, mélangez bien</li>
+                            <li>Émiettez ensuite votre pâte d’arachide dans le mélange de manioc</li>
+                            <li>Préparez vos feuilles d’emballage</li>
+                            <li>Posez une casserole assez grande sur le feu et posez un panier vapeur ou une assiette à l’envers dans le fond de la marmite</li>
+                            <li>Ajoutez de l’eau et portez à ébullition</li>
+                            <li>Confectionnez des boudins avec la pâte et ficelez les sans serrer</li>
+                            
+                        </ul>
+                    </div>
 
-                <p></p>
-                <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ol>
+                    <div id="cuisson02">
+                        <h4>
+                            <i class="fa-solid fa-fire-burner"></i>
+                            <p>Cuisson</p>
+                        </h4>
+                        <ul>
+                            <li>Posez les pains de manioc sur le panier vapeur ou sur le revers de l’assiette</li>
+                            <li>Ajoutez de l’eau et portez à ébullition</li>
+                            <li>Confectionnez des boudins avec la pâte et ficelez les sans serrer</li>
+                            <li>Posez les pains de manioc sur le panier vapeur ou sur le revers de l’assiette</li>
+                            <li>Faites cuire 45mn 1h à feu doux</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="card">
-            <img src="../assets/Images/namgwon.jpg" alt="">
-            <div class="card-content">
-                <h4></h4>
-                <p></p>
-                <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ul>
-
-                <p></p>
-                <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ol>
+            <div class="slide-container" id="recipe3">
+                <img src="../assets/Images/Mendip me zoñ.png" alt="">
+                <div class="vertical-row"></div>
+                <div class="slide-content">
+                    <h4>Mendim me zoñ</h4>
+                    <p>
+                        Encore une recette avec de l’aubergine africaine, mais cette fois en boisson detox, anti graisse. 
+                        Cette eau d’aubergine africaine très appréciée chez les Béti pour son gout un peu amère, s’avère 
+                        en fait un puissant moyen de lutter contre le cholestérol mais aussi pour favoriser l’élimination et donc l’amaigrissement.  Ici il n’y a pas dosage précis tout dépend du degré d’amertume que vous pouvez supporter.
+                    </p>
+                    <button type="button" id="btn03"><i class="fa-solid fa-utensils"></i> Lire plus</button>
+                </div>
+                    <div id="recipie03-content">
+                        <div id="ingredient03">
+                            <h4>
+                                <i class="fa-solid fa-jar-wheat"></i>
+                                <p>Ingrédients</p>
+                            </h4>
+                            <ul>
+                                <li>4 aubergines africaines</li>
+                                <li>1l d’eau</li>
+                            </ul>
+                        </div>
+                        <div id="preparation03">
+                            <h4>
+                                <i class="fa-solid fa-mortar-pestle"></i>
+                                <p>Préparation</p>
+                            </h4>
+                            <ul>
+                                <li>Coupez le feu et laissez un peu refroidir</li>
+                                <li>Faites bouillir les aubergines africaine dans le litre d’eau 10 à 20mn,</li>
+                                <li>A l’aide d’une cuillère à bois, écrasez l’aubergine de manière à faire ressortir la pulpe</li>
+                                <li>Laissez le tout macérer et servez l’eau (infusion) tiède après l’avoir filtrée ou non selon votre préférence.</li>
+                                <li>chez moi on l’accompagne souvent de plantain pilé, elle est souvent servie le matin mais peut être consommée à toute heure.</li>
+                            </ul>
+                        </div>
+                        <div id="cuisson03">
+                            <h4>
+                                <i class="fa-solid fa-fire-burner"></i>
+                                <p>Cuisson</p>
+                            </h4>
+                            <ul>
+                                <li>
+                                    Le jus d'obergine africaine n'est pas un met qui nécessite une quelconque cuisson
+                                    il se mange à froid après la phase de macération.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>     
             </div>
-        </div>
+            <div class="slide-container" id="recipe4">
+                <img src="../assets/Images/ntouba ekon.jpg" alt="">
+                <div class="vertical-row"></div>
+                <div class="slide-content">
+                    <h4>Ntouba ekon</h4>
+                    <p>
+                        Le plantain est un légume très prisé au Cameroun, il accompagne beaucoup de plats. Facilement assimilable à la banane douce par sa forme 
+                        et sa couleur, le plantain se mange essentiellement cuit, mûr ou non mûr. Le plantain se mange bouilli, frit, grillé ou pilé.
+                    </p>
+                    <button type="button" id="btn04"><i class="fa-solid fa-utensils"></i> Lire plus</button>
+                </div>
 
-        <div class="card">
-            <img src="../assets/Images/ntouba ekon.jpg" alt="">
-            <div class="card-content">
-                <h4></h4>
-                <p></p>
-                <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ul>
+                <div id="recipie04-content">
+                    <div id="ingredient04">
+                        <h4>
+                            <i class="fa-solid fa-jar-wheat"></i>
+                            <p>Ingrédients</p>
+                        </h4>
+                        <ul>
+                            <li>du plantain vert ou à peine jauni</li>
+                            <li>de l’eau</li>
+                        </ul>
+                    </div>
 
-                <p></p>
-                <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ol>
+                    <div id="preparation04">
+                        <h4>
+                            <i class="fa-solid fa-mortar-pestle"></i>
+                            <p>Préparation</p>
+                        </h4>
+                        <ul>
+                            <li>épluchez vos plantains et coupez-les en 3 ou 4. Rincez-les, mettez les dans une casserole et couvrez les d’eau.</li>
+                            <li>Faites cuire 20mn à feu moyen. Une fois les plantains cuits, égouttez les et mettez les dans le mortier</li>
+                            <li>Laissez tiédir environ 5-10mn et pilez énergiquement jusqu’à obtention d’une pâte lisse et compacte.</li>
+                            <li>Roulez cette pâte en boudin et coupez-le en tranches.</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="card">
-            <img src="../assets/Images/Mendip me zoñ.png" alt="">
-            <div class="card-content">
-                <h4></h4>
-                <p></p>
-                <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ul>
-
-                <p></p>
-                <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ol>
-            </div>
-        </div>
-
+            <h3 id="Grandes-occasion" >Les <span>mets</span> des grandes <span>occasions</span></h3>
+        </section>
     </section>
+    
+    <footer>
+        <div class="fotter-section arcticle">
+        <h4>Articles</h4>
+        <ul>
+            <li><a href="pages/Danse.html">Danse traditionnelle</a></li>
+            <li><a href="pages/mode.html">Tissu traditionnel</a></li>
+            <li><a href="pages/traditions.html">cérémonies traditionnelles</a></li>
+            <li><a href="pages/artistique.html">Savoir-faire artistique</a></li>
+            <li><a href="pages/mets.html">mets traditionnels</a></li>
+        </ul>
+        </div>
+        <div class="fotter-section about">
+            <h4>A propos de nous</h4>
+            <p>
+                Découvrez en plus et  restez à l'affut sur la sortie de nouveaux articles
+                sur la culture du peuple de la forêt, en vous inscrivant et en recevant 
+                directement des notifications de nouvelles sorties, articles et produits
+                issues de la culture Bulu.
+            </p>
+            <div class="icons">
+                <a href="https://www.instagram.com/ny_maelstrom/?__pwa=1#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/me/"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+                    
+        </div>
+        <div class="fotter-section localisation">
+            <h4>Localisation</h4>
+            <ul>
+                <li><a href="">Polytech Yaoundé</a></li>
+                <li><a href="pages/Aprospos.html">A propos de nous</a></li>
+            </ul>
+        </div>
+    </footer>
 
 </body>
 </html>

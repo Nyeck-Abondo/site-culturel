@@ -369,7 +369,6 @@ header a:hover {
     left: 2%;
     border-radius: 5px;
 
-    overflow: hidden;
     z-index: 5;
 }
 
@@ -385,7 +384,7 @@ header a:hover {
 }
 
 .card.inactive {
-    overflow: hidden;
+    
     height: 48vh;
     transition: height 0.8s ease-in-out;
 }
@@ -509,7 +508,7 @@ span {
 #card-food01 {
     position: relative;
     left: -1.5%;
-    overflow: hidden !important;
+    
     animation: lateral-slide-right linear both;
     animation-timeline: view();
 }

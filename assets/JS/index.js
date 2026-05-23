@@ -86,10 +86,6 @@ foodCardBtn05.addEventListener('click', () =>{
             foodCard05Global.classList.remove('active')   
         }
 
-        if (foodCard05Global.classList.contains('active')) {
-            foodCard05Global.classList.remove('active')
-        }
-
         setTimeout(() =>{
                 unOrderedList.style.opacity = '0'
                 OrderedList.style.opacity = '0'

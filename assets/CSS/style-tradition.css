@@ -100,3 +100,80 @@ nav {
     background: var(--Text-col-hovered);
     color: aliceblue;
 }
+
+
+
+/*===================================
+*
+*STYLE DU FOOTER DE LA PAGE
+* DE CUISINE
+*
+*======================================
+*/
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    background: #080b12 !important;
+    color: #ffffff;
+    width: 100%;
+    height: 19rem;
+    padding-top: 1rem;
+    padding-left: 4rem;
+    margin-top: 7rem;
+}
+
+.fotter-section {
+    width: 300px;
+}
+
+.fotter-section p {
+    padding-top: 1rem;
+    line-height: 1.4rem;
+    padding-bottom: 1rem;
+    font-weight: 100;
+    color: #6a6b6c;
+}
+
+.fotter-section h4 {
+    color: #1daa98;
+}
+
+.fotter-section ul li a {
+    text-decoration: none;
+    color: #6a6b6c
+}
+
+.fotter-section ul li {
+    padding-top: 1rem;
+    font-family: Helvetica;
+    list-style: none;
+}
+
+.localisation h4{
+    color: #962F42 !important;
+}
+
+.about h4 {
+    color: #AF7D4A !important;
+}
+
+.fotter-section.article h4 {
+    color: #2A7384 !important;
+}
+
+.icons {
+    font-size: 1.6rem !important;
+    display: flex;
+    gap: 1.3rem;
+}
+
+.icons a {
+    color: #ffffff;
+}
+
+i:hover {
+    color: #AF7D4A;
+    cursor: pointer;
+}
