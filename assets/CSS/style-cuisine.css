@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet');
 
 @font-face {
     font-family: 'Lobster';
@@ -101,6 +102,38 @@ nav {
     color: aliceblue;
 }
 
+.light-night {
+    width: 4rem;
+    background: linear-gradient(to right, #a66139, #bd8750);
+    backdrop-filter: blur(10px);
+    border-radius: 4rem;
+    max-height: 25px;
+    display: flex;
+    align-items: center;
+}
+
+#ln-btn {
+    position: relative;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    z-index: 3;
+    left: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+#ln-btn:hover {
+    width: 34px;
+    height: 34px;
+    font-size: 1.2rem;
+}
+
+#ln-btn.light {
+    left: 52%;
+    transition: all 0.2s ease-in-out;
+}
+
 /*===================================
 *
 *STYLE DE LA PAGE EN GENERAL (PAGE D'HISTOIRE)
@@ -110,7 +143,7 @@ nav {
 
 header {
     height: 98vh;
-    background-color: #090909f6;
+    background-color: #080b12;
     backdrop-filter: blur(10px);
     display: flex;
     align-items: center;
@@ -118,6 +151,7 @@ header {
     margin-right: 0.4rem;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
+    z-index: 5;
 }
 
 header img {
@@ -197,6 +231,8 @@ header img {
     background: #121415;
     margin-top: 8rem;
     z-index: -1;
+    width: 100%;            /* Redéfinit une largeur propre */
+    /* Empêche le site de trop s'étirer sur les grands écrans */
 }
 
 /*===================================
@@ -243,8 +279,6 @@ aside > a {
     grid-template-rows: max-content;
     align-items: center;
     margin-top: 7rem;
-    position: relative;
-    right: -15vw;
     width: 74%;
     border: none;
     border-radius: 5px;
@@ -335,8 +369,15 @@ aside > a {
 *======================================
 */
 
+.recepies {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centre horizontalement les enfants */
+    width: 100%;
+}
+
 #recipie01-content, #recipie02-content, #recipie03-content,
-#recipie04-content {
+#recipie04-content, #recipie05-content {
     grid-row: 2 / 3;
     grid-column: 1 / 4;
     display: grid;
@@ -345,21 +386,21 @@ aside > a {
 }
 
 #recipie01-content h4, #recipie02-content h4, #recipie03-content h4, 
-#recipie04-content h4 {
+#recipie04-content h4, #recipie04-content h4 {
     font-size: 1.9rem;
     text-align: center;
     color: #ab4a12;
 }
 
 #recipie01-content h4 > p, #recipie02-content h4 > p, #recipie03-content h4 > p,
-#recipie04-content h4 > p {
+#recipie04-content h4 > p, #recipie05-content h4 > p {
     font-size: 0.9rem;
     text-align: center;
     color: #fff;
 }
 
 #recipie01-content li, #recipie02-content li, #recipie03-content li,
-#recipie04-content li {
+#recipie04-content li, #recipie05-content li {
     line-height: 1.8rem;
     font-family: 'Poppins';
     font-size: 1.1rem;
@@ -368,7 +409,8 @@ aside > a {
 #preparation01, #cuisson01, #ingredient01, 
 #preparation02, #cuisson02, #ingredient02,
 #preparation03, #cuisson03, #ingredient03,
-#preparation04, #ingredient04 {
+#preparation04, #ingredient04,
+#preparation05, #ingredient05 {
     background-color: #ffdda9;
     border-radius: 8px;
     color: #080b12;
@@ -395,7 +437,8 @@ aside > a {
 #ingredient01 i, #preparation01 i, #cuisson01 i,
 #ingredient02 i, #preparation02 i, #cuisson02 i,
 #ingredient03 i, #preparation03 i, #cuisson03 i,
-#ingredient04 i, #preparation04 i {
+#ingredient04 i, #preparation04 i,
+#ingredient05 i, #preparation05 i {
     font-size: 9rem;
     color: #f5f1ed;
 }
@@ -406,6 +449,21 @@ aside > a {
 *
 *======================================
 */
+
+#recipe2 {
+    background-color: #f8f7f5;
+    
+    width: 100%;
+    padding-right: 10rem;
+    padding-left: 10rem;
+    padding-bottom: 3rem;
+    padding-top: 3rem;
+    position: relative;
+    left: 0;
+
+    color: #080b12;
+    border: none;
+}
 
 #preparation02, #cuisson02, #ingredient02 {
     left: 0 !important;
@@ -418,6 +476,37 @@ aside > a {
     align-items: center;
     gap: 3rem;
     transform: translateY(50%);
+}
+
+/*===================================
+*
+*STYLE GENERAL DE LA RECETTE 5
+*
+*======================================
+*/
+
+#recipe5 {
+    margin-bottom: 3rem;
+}
+
+#grandes-occasions {
+    font-family: 'Poppins';
+    font-size: 6rem;
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+#recette-phare {
+    font-family: 'Poppins';
+    font-size: 6rem;
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+span {
+    color: wheat;
 }
 
 /*===================================
@@ -462,6 +551,17 @@ aside > a {
     bottom: 50%;
 }
 
+#ingredient05.reveal, #preparation05.reveal {
+    opacity: 1;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    transform: translateX(-50%);
+}
+
+#preparation05, #ingredient05 {
+    left: 50% !important;
+}
 
 @starting-style {
     #ingredient01.reveal, #preparation01.reveal, #cuisson01.reveal {
@@ -480,6 +580,11 @@ aside > a {
     }
 
     #ingredient04.reveal, #preparation04.reveal {
+        opacity: 0;
+        transform: translateY(0);
+    }
+
+    #ingredient05.reveal, #preparation05.reveal {
         opacity: 0;
         transform: translateY(0);
     }
@@ -506,13 +611,13 @@ aside > a {
 }
 
 .deco-02 {
-    top: 300vh;
-    right: -80px;
+    top: 500vh;
+    right: -50px;
     animation: deco-animation-02 3.5s ease 0.4s infinite alternate forwards;
 }
 
 .deco-03 {
-    top: 140vh;
+    top: 450vh;
     right: 50%;
     animation: deco-animation-03 3.5s ease-in 0.2s infinite alternate forwards;
 }
@@ -576,25 +681,26 @@ aside > a {
 
 @keyframes deco-animation-02 {
     from {
-        top: 300vh;
-        right: -80px;
+        top: 500vh;
+        right: -50px;
     }
     to {
-        top: 200vh;
-        transform: rotate(65deg);
+        top: 300vh;
+        transform: rotate(105deg);
         transform: translateX(160px);
     }
 }
 
 @keyframes deco-animation-03 {
     form {
-        top: 140vh;
+        top: 450vh;
         right: 50%;
     }
     to {
-        top: 190vh;
+        top: 400vh;
         transform: rotate(65deg);
         transform: translateX(160px);
+        
     }
 }
 

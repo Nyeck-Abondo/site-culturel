@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="../assets/CSS/style-cuisine.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="../assets/JS/mets.js" defer></script>
+    <script src="../assets/JS/index.js"></script>
     <title>Document</title>
 </head>
 <body>
@@ -13,11 +14,16 @@
         <div class="logo">BuluCulture</div>
         <ul class="nav-links">
             <li><a href="../index.html">Maison</a></li>
-            <li><a href="">coutumes</a></li>
             <li><a href="Cuisine.html">Cuisine</a></li>
             <li><a href="traditions.html">Evenements</a></li>
             <li><a href="histoire.html">Origines</a></li>
             <li><a href="Aprospos.html">A propos</a></li>
+
+            <div class="light-night">
+                <button id="ln-btn" type="button">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
         </ul>
 
         <div class="btns">
@@ -35,7 +41,7 @@
             </p>
             
             <div class="navigation-inner">
-                <a href="#">
+                <a href="#grandes-occasions">
                     <i class="fa-solid fa-bowl-rice"></i>
                     Les grandes occasions
                 </a>
@@ -66,12 +72,14 @@
             <svg width="300px" height="300px"  class="decoration deco-02">
                 <circle cx="150" cy="150" r="150"></circle>
             </svg>
-            <svg width="400px" height="400px" class="decoration deco-03">
-                <circle cx="200" cy="200" r="200"></circle>
+            <svg width="100px" height="100px" class="decoration deco-03">
+                <circle cx="50" cy="50" r="50"></circle>
             </svg>
             <svg width="300px" height="300px" class="decoration deco-04">
                 <circle cx="150" cy="150" r="150"></circle>
             </svg>
+
+            <h3 id="recette-phare">Les recettes <span>phares</span> du pays Bulu</h3>
 
             <div class="slide-container" id="recipe1">
                 <img src="../assets/Images/kpwem.png" alt="">
@@ -292,7 +300,50 @@
                 </div>
             </div>
 
-            <h3 id="Grandes-occasion" >Les <span>mets</span> des grandes <span>occasions</span></h3>
+            <h3 id="grandes-occasions" >Les <span>mets</span> des grandes <span>occasions</span></h3>
+            <div class="slide-container" id="recipe5">
+                <img src="../assets/Images/namgwon.jpg" alt="">
+                <div class="vertical-row"></div>
+                <div class="slide-content">
+                    <h4>namgwon</h4>
+                    <p>
+                        Plat préparé à base des graines de courge moulues, ce met est l'un des plus appréciés 
+                        de la communauté Ekan et particulièrement celle bulu. Il est généralement préparé dans 
+                        le cadre de grandes occasions telles que les mariages, ou sa réussite symbolise beaucoup
+                        poue la famille du marié.
+                    </p>
+                    <button type="button" id="btn05"><i class="fa-solid fa-utensils"></i> Lire plus</button>
+                </div>
+
+                <div id="recipie04-content">
+                    <div id="ingredient05">
+                        <h4>
+                            <i class="fa-solid fa-jar-wheat"></i>
+                            <p>Ingrédients</p>
+                        </h4>
+                        <ul>
+                            <li>Piment, ail, poivre</li>
+                            <li>sel de cuisine</li>
+                        </ul>
+                    </div>
+
+                    <div id="preparation05">
+                        <h4>
+                            <i class="fa-solid fa-mortar-pestle"></i>
+                            <p>Préparation</p>
+                        </h4>
+                        <ul>
+                            <li>Sécher et griller les graines de couges préalablement décortiquées.</li>
+                            <li>Mougre les graines décortiques dans un moulin ordinaire ou une pierre à écraser.</li>
+                            <li>Cuire la viande ou le poisson selon les préférences</li>
+                            <li>Dans un récipient, mélanger les graines moulues et le bouillon issu de la cuisson de la viande ou du poisson</li>
+                            <li>Déposer la pâte obtenu dans des feuilles de bananier préalablement ramolies à la flamme ou à l'eau chaude.</li>
+                            <li>Ajouter les morceaux de viande de façon étérogène</li>
+                            <li>attacher la pâte contenue dans les </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </section>
     </section>
     

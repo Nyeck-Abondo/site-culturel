@@ -128,3 +128,88 @@ slideBtn04.addEventListener("click", () => {
         preparation04.classList.add("reveal")
     }
 })
+
+/**
+ * ========================================
+ * ANIMATION DE LA SECONDE RECETTE DE 
+ * CUISINE
+ * ========================================
+ */
+
+const slideBtn05 = document.getElementById("btn05")
+const slideContainer05 = document.getElementById("recipe3")
+const recipeContent05 = document.getElementById("recipie05-content")
+
+//VARIABLES DES PANEAUX DEROULANTS
+const ingredient05 = document.getElementById("ingredient05")
+const preparation05 = document.getElementById("preparation05")
+
+slideBtn05.addEventListener("click", () => {
+    if(slideContainer05.classList.contains('active')) {
+        ingredient05.classList.remove('reveal')
+        preparation05.classList.remove('reveal')
+        slideContainer05.classList.remove('active') 
+    } else {
+        slideContainer05.classList.add('active')
+        ingredient05.classList.add("reveal")
+        preparation05.classList.add("reveal")
+    }
+})
+
+/**
+ * =======================================
+ * GESTION DU THEME DE LA PAGE DE CUISINE
+ * =======================================
+ */
+
+const themeBtn = document.getElementById("ln-btn")
+const header3 = document.querySelectorAll('h3')
+const header = document.querySelector("header")
+const mainContent = document.querySelector('.main-content')
+const slide = document.querySelector('.slide-container')
+const textHeading = document.querySelectorAll('.slide-content h4')
+const recipe2 = document.getElementById("recipe2")
+const slideText = document.querySelectorAll('.slide-content p')
+
+function changeTheme() {
+    if (themeBtn.classList.contains("light")) {
+        header.style.background = "#8A4621"
+        mainContent.style.background = "#FBF9F4"
+        slide.style.color = "#231B15"
+        header3.forEach(heading =>{
+            heading.style.color = "#8A4621"
+        })
+
+        slideText.forEach(paragraph => {
+            paragraph.style.color = "#080b12"
+        })
+
+        recipe2.style.background = "#4e342e"
+        recipe2.style.color = "#fff"
+    } else {
+        header.style.background = "#080b12"
+        mainContent.style.background = "#121415"
+        slide.style.color = "#fff"
+        header3.forEach(heading =>{
+            heading.style.color = "#fff"
+        })
+
+        slideText.forEach(paragraph => {
+            paragraph.style.color = "#fff"
+        })
+
+        recipe2.style.background = "#f8f7f5"
+        recipe2.style.color = "#fff"
+    }
+}
+
+themeBtn.addEventListener("click", () =>{
+    if (themeBtn.classList.contains("light")) {
+        themeBtn.classList.remove("light")
+        changeTheme()
+    } else {
+        themeBtn.classList.add("light")
+        changeTheme()
+    }
+    
+})
