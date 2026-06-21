@@ -118,3 +118,11 @@ foodCardBtn05.addEventListener('click', () =>{
         foodCardBtn05.classList.add('active')
     }
 });
+
+
+//FADE IN DES PAGES HTML
+window.addEventListener('pageswap', (e) => {
+  if (e.viewTransition && navigation.activation.navigationType === 'traverse') {
+    document.documentElement.classList.add('back-navigation');
+  }
+});

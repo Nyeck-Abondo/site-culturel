@@ -1,3 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 @font-face {
     font-family: 'Roboto';
     src: url(../Police/RobotoSlab-Regular.woff2);
@@ -29,7 +34,7 @@
 /*Definition des variables globales de style de la page*/
 :root {
     --main-back-g: #fff;
-    --nav-color: #1b1b1b59;
+    --nav-color: #1b1b1bd3;
     --short-Card-btn-color: #38241A;
     --short-card-btn-color-hovered: #f5f1ed;
     --Text-color: #f0f0f0;
@@ -179,7 +184,7 @@ header {
     background-position: center;
 
     /*redimensionnement */
-    height: 98vh;
+    height: 90vh;
     width: 100%;
     display: flex;
     align-items: center;
@@ -194,9 +199,10 @@ header {
 }
 
 header h3 {
+    font-family: 'Righteous';
     color: white;
     position: relative;
-    top: 14rem;
+    top: 10rem;
     font-size: 1.5rem;
 }
 
@@ -276,7 +282,7 @@ header svg path {
     padding-left: 5rem;
     padding-right: 5rem;
     padding-top: 10rem;
-    background-color: rgba(102, 35, 1, 0.69) !important;
+    background-color: #38241A !important;
 
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -285,6 +291,7 @@ header svg path {
 
 .presentation .content {
     background-color: #f0f0f0;
+    line-height: 1.86rem;
 }
 
 /*============================================
@@ -430,8 +437,9 @@ header svg path {
 */
 .main-content h1 , .introduction h1{
     color: #38241A;
-    font-size: 3.5rem;
-    font-family: 'Anton';
+    font-size: 6rem;
+    font-weight: 700;
+    font-family: 'Righteous';
     text-align: center;
 }
 
@@ -452,6 +460,41 @@ header svg path {
 *
 *=============================================
 */
+
+/*STYLE DE LA CARTE DE HEADER*/
+.card-header-container {
+    display: flex;
+    gap: 3rem;
+}
+
+.card-header {
+    background: transparent;
+    color: #f0f0f0;
+    position: relative;
+    top: 18rem;
+    width: 350px;
+    height: 70px;
+    opacity: 0.95;
+    backdrop-filter: blur(5px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 1.5rem;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 25px;
+    border:  5px solid #f0f0f0;
+}
+
+.card-header i {
+    font-size: 2em;
+}
+
+/*carte d'introduction */
 .introduction-card-container {
     display: flex;
     justify-content: center;
@@ -463,6 +506,9 @@ header svg path {
     justify-content: center;
     flex-wrap: wrap;
     margin-top: 10px;
+
+    animation: reveal linear both;
+    animation-timeline: view();
 }
 
 .introduction-card {
@@ -478,33 +524,19 @@ header svg path {
     margin-top: 9rem;
 }
 
-.special-card {
-    width: 420px;
-    height: auto;
-    background-color: #f0f0f0;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0px 2px 4px #1b1b1b59;
-    margin: 20px;
-}
-
-
-.special-card img {
-    display: block;
-    height: auto;
-    width: 100%;
-}
-
 .card {
-    width: 320px;
-    height: 400px;
+    width: 600px;
+    height: 300px;
     background-color: #f0f0f0;
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0px 2px 4px #1b1b1b59;
     margin: 20px;
+    position: relative;
     transition: 1s;
     background-color: var(--Large-card-bg);
+    animation: reveal linear both;
+    animation-timeline: view();
 }
 
 
@@ -516,86 +548,67 @@ header svg path {
     background: transparent;
 }
 
+.card img:hover {
+    transform: scale(1.2);
+}
+
 .card:hover {
-    transform: scale(1.02);
-    transform: translateY(-20px);
+    transform: scale(1.05);
 }
 
 .card img {
     width: 100%;
     height: auto;
+    transition: all 0.3s ease-out;
 }
 
 .card-content {
     padding: 16px;
     margin: 0;
-}
-
-.special-card .card-content {
-    background: rgba(102, 35, 1, 0.69);
-}
-
-.special-card .card-content h3, .special-card .card-content p {
-    color: #f0f0f0;
+    position: relative;
+    top: -12rem;
+    z-index: 5;
 }
 
 .card-content h3 {
-    font-size: 28px;
+    font-size: 3rem;
+    font-family: 'Righteous';
     margin-bottom: 8px;
-    text-align: center;
+    text-align: left;
+    color: wheat;
 }
 
 .card-content p {
-    color: #666;
+    color: #dddad6;
     font-size: 15px;
     line-height: 1.3;
     text-align: justify;
+    padding-right: 12rem;
 }
 
 .Explore-btn {
     display: inline-block;
-    padding: 8px 16px;
+    padding: 16px 22px;
     background-color: #333;
     text-decoration: none;
-    border-radius: 4px;
-    margin-top: 16px;
+    border-radius: 50%;
     color: #fff;
     transition: 1s;
     
+    position: absolute;
+    left: 80%;
+    top: 55%;
+}
+
+.Explore-btn i {
     position: relative;
-    left: 40%;
-}
-
-.special-card .Explore-btn {
-    background-color: var(--short-Card-btn-color);
-}
-
-.special-card .Explore-btn {
-    background-color: var(--short-Card-btn-color);
-}
-
-.special-card .Explore-btn:hover {
-    background-color: var(--short-card-btn-color-hovered);
-}
-
-.special-card .Explore-btn:hover {
-    background-color: var(--short-card-btn-color-hovered);
+    font-size: 1.5rem;
+    font-weight: 700;
 }
 
 .Explore-btn:hover {
     background: #fff;
     color: #333;
-}
-
-.special-card-container {
-    width: 100%;
-    height: 30rem;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 30rem;
-    background-image: url(../Images/footter-img.jpg);
 }
 
 .pre-header svg {
@@ -604,104 +617,127 @@ header svg path {
 
 /*============================================
 *
-*STYLE DES SLIDES DE GALERIE DE LA LANDING 
-*PAGE DU
+*STYLE DES SECTIONS INTERNES LA LANDING PAGE DU
 *SITE INTERNET
 *
 *=============================================
 */
-.galerie-section {
-    width: 100%;
-    height: 80vh;
-    display: flex;
+
+.event-container {
+    display: grid;
     align-items: center;
-    justify-content: center;
+    grid-template-columns: 1fr 1fr;
+
+    background-color: #38241A;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    margin-bottom:  5rem
 }
 
-.slide-container {
-    height: 400px;
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: start;
+.event-container > .card + p {
+    font-family: 'Poppins';
+    font-size: 3.6rem;
+    font-weight: 800;
+    color: #a9631d;
+    padding-right: 4rem;
+    position: relative;
+    animation: lateral-slide-left linear both;
+    animation-timeline: view();
 }
 
-.slide-card {
-    width: 80px;
-    border-radius: 2rem;
-    background-size: cover;
-    cursor: pointer;
-    overflow: hidden;
-    margin: 0 10px;
-    display: flex;
-    align-items: flex-end;
-    transition: 3s cubic-bezier(.28, -0.03, 0, .99);
-    box-shadow: 0px 10px 30px -5px rgba(0, 0, 0, 0.8);
+.event-container .card {
+    position: relative;
+    left: 5rem;
 }
 
-.slide-card > .slide-row {
-    color: var(--Text-color);
-    display: flex;
-    flex-wrap: nowrap;
+.event-container + h1 {
+    width: 700px;
+    text-align: left;
+    position: relative;
+    animation: lateral-slide-right linear both;
+    animation-timeline: view();
 }
 
-.slide-card > .slide-row > .icon {
-    background: #223;
-    color: white;
-    border-radius: 50%;
-    width: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 15px;
+.societe  .card {
+    width: 1000px;
+    height: 550px;
 }
 
-.slide-card > .slide-row > .description {
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    height: 80px;
-    width: 520px;
-    opacity: 0;
-    transform: translateY(30px);
-    transition: all 1s ease;
+/*==============================================
+*
+*ANIMATIONS GENERALES DE LA PAGE DE CUISINE
+*
+*===============================================
+*/
+@keyframes reveal {
+    from {
+        opacity: 0.8;
+        transform: translateY(150px);
+    }
+    45% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
 }
 
-.description p {
-    color: #b0b0ba;
-    padding-top: 5px;
+@keyframes lateral-slide-right {
+    from {
+        left: -25%;
+        opacity: 0.5;
+    }
+    45% {
+        opacity: 1;
+        left: -1.5%;
+    }
 }
 
-.description h4 {
-    text-transform: uppercase;
+@keyframes lateral-slide-left {
+    from {
+        left: 20%;
+    }
+    45% {
+        left: 0%;
+    }
 }
 
-input {
-    display: none;
+@keyframes deco-animation-01 {
+    form {
+        top: 90vh;
+        left: -80px;
+    }
+    to {
+        top: 100vh;
+        left: -150px;
+        transform: rotate(35deg);
+        transform: translateX(-150px);
+        transform: translateY(70px);
+    }
 }
 
-input:checked + label {
-    width: 600px;
+
+
+@keyframes deco-animation-02 {
+    from {
+        top: 200vh;
+        right: -80px;
+    }
+    to {
+        top: 150vh;
+        transform: rotate(65deg);
+        transform: translateX(160px);
+    }
 }
 
-input:checked + label .description {
-    opacity: 1 !important;
-    transform: translate(0) !important;
-}
-
-.slide-card[for="c1"] {
-    background-image: url(../Images/palais-royal-chefferie-bulu.jpg);
-}
-
-.slide-card[for = "c2"] {
-    background-image: url(../Images/coutumes.jpg);
-}
-
-.slide-card[for = "c3"] {
-    background-image: url(../Images/Fang_Ngil_Berlin-01.jpg);
-}
-
-.slide-card[for = "c4"] {
-    background-image: url(../Images/Masque_à_quatre_visages-Fang.jpg);
+@keyframes deco-animation-03 {
+    form {
+        top: 140vh;
+        right: 50%;
+    }
+    to {
+        top: 190vh;
+        transform: rotate(65deg);
+        transform: translateX(160px);
+    }
 }
 
 /*============================================
@@ -711,6 +747,11 @@ input:checked + label .description {
 *
 *=============================================
 */
+main + svg {
+    margin-top: 4rem;
+    position: relative;
+    top: 5px;
+}
 
 footer {
     display: flex;
@@ -722,7 +763,6 @@ footer {
     height: 19rem;
     padding-top: 1rem;
     padding-left: 4rem;
-    margin-top: 7rem;
 }
 
 .fotter-section {

@@ -693,7 +693,7 @@ span {
 */
 @keyframes reveal {
     from {
-        opacity: 0;
+        opacity: 0.7;
         transform: translateY(150px);
     }
     45% {

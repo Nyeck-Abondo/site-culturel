@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet');
 
 @font-face {
     font-family: 'Lobster';
@@ -11,7 +12,7 @@
 
 /*Definition des variables globales de style de la page*/
 :root {
-    --main-back-g: #fdfcf8;
+    --main-back-g: #f0f0f0;
     --nav-color: #111111e3;
     --short-Card-btn-color: #38241A;
     --short-card-btn-color-hovered: #f5f1ed;
@@ -101,7 +102,288 @@ nav {
     color: aliceblue;
 }
 
+.light-night {
+    width: 4rem;
+    background: linear-gradient(to right, #a66139, #bd8750);
+    backdrop-filter: blur(10px);
+    border-radius: 4rem;
+    max-height: 25px;
+    display: flex;
+    align-items: center;
+}
 
+#ln-btn {
+    position: relative;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    z-index: 3;
+    left: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+#ln-btn:hover {
+    width: 34px;
+    height: 34px;
+    font-size: 1.2rem;
+}
+
+#ln-btn.light {
+    left: 52%;
+    transition: all 0.2s ease-in-out;
+}
+
+/*===================================
+*
+*STYLE DU HEADER DE LA PAGE
+* DE CUISINE
+*
+*======================================
+*/
+
+header {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../Images/Danses-Patrimoniales-Ekang-SFE-.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    height: 98vh;
+    width: 100%;
+}
+
+header h1 {
+    color: #ffffffc3;
+    font-family: 'Righteous', sans-serif;
+    font-size: 7rem;
+    font-weight: 1000;
+    line-height: 7rem;
+    letter-spacing: 0.3rem;
+
+    text-align: center;
+    position: relative;
+    top: -10%;
+}
+
+header p {
+    color: #ffffffb4;
+    font-family: 'Poppins';
+    font-size: 1.5rem;
+    letter-spacing: 0.5rem;
+    line-height: 3rem;
+    font-weight: 700;
+    max-width: 1200px;
+    text-align: center;
+    position: relative;
+    top: -6%;
+}
+
+header button {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 0.9rem;
+    padding-top: 0.9rem;
+
+    font-family: 'Poppins';
+    font-size: 1.5rem;
+    font-weight: 700;
+
+    border: none;
+    border-radius: 30px;
+}
+
+header button i {
+    font-size: 1.9rem;
+    padding-right: 1rem;
+}
+
+/*===================================
+*
+*STYLE DE L'INTRO DE SECTION TOQUER PORTE
+* DE LA PAGE DE CEREMONIE
+*
+*======================================
+*/
+
+.introduction-dote {
+    margin-top: 5rem;
+}
+
+.introduction-dote > h1 {
+    font-family: 'Righteous';
+    font-size: 6rem;
+    text-align: center;
+    color: #dda53c;
+}
+
+.introduction-dote > h1 + p {
+    margin-right: 8rem;
+    margin-left: 3rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+/*===================================
+*
+*STYLE DE LQ SECTION TOQUER PORTE
+* DE LA PAGE DE CEREMONIE
+*
+*======================================
+*/
+
+.toque-porte {
+    width: 90%;
+    margin-left: 3rem;
+    background: transparent;
+    line-height: 1.8rem;
+    padding-top: 2rem;
+    padding-left: 1.8rem;
+    padding-right: 1.8rem;
+    padding-bottom: 1.8rem;
+}
+
+.toque-porte h1 {
+    font-family: 'Righteous';
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #080b12db;
+}
+
+.toque-porte p {
+    font-family: 'Poppins';
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: justify;
+}
+
+.card img:hover {
+    transform: scale(1.2);
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    transition: all 0.3s ease-out;
+}
+
+.card-content {
+    padding: 16px;
+    margin: 0;
+    position: relative;
+    top: -10rem;
+    z-index: 5;
+}
+
+.card-content h3 {
+    font-size: 2rem;
+    font-family: 'Righteous';
+    margin-bottom: 8px;
+    text-align: left;
+    color: wheat;
+}
+
+.card-content p {
+    color: #dddad6;
+    font-size: 15px;
+    line-height: 1.3;
+    text-align: justify;
+    padding-right: 12rem;
+}
+
+.card {
+    width: 600px;
+    height: 300px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px #1b1b1b59;
+    margin-left: 5rem;
+    margin-top: 2rem;
+    position: relative;
+    transition: 1s;
+    background-color: var(--Large-card-bg);
+    animation: reveal linear both;
+    animation-timeline: view();
+}
+
+.toquer-present {
+    display: flex;
+    gap: 2rem;
+}
+
+
+.dote {
+    width: 90%;
+    margin-left: 3rem;
+    margin-top: 5rem;
+    background: transparent;
+    line-height: 1.8rem;
+    padding-top: 2rem;
+    padding-left: 1.8rem;
+    padding-right: 1.8rem;
+    padding-bottom: 1.8rem;
+}
+
+.dote h1 {
+    font-family: 'Righteous';
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #dda53c;
+}
+
+.dote p {
+    font-family: 'Poppins';
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: justify;
+}
+
+/*===================================
+*
+*STYLE DES DECORATIONS FLOTTANTES DE 
+*LA PAGE DE CUISINE
+*
+*======================================
+*/
+
+.decoration {
+    fill: #a66139;
+    position: absolute;
+    z-index: -15;
+}
+
+.deco-01 {
+    top: 90vh;
+    left: -80px;
+    animation: deco-animation-01 2.1s ease-in-out 1s infinite alternate forwards running;
+}
+
+.deco-02 {
+    top: 200vh;
+    right: -80px;
+    animation: deco-animation-02 3.5s ease 0.4s infinite alternate forwards;
+}
+
+.deco-03 {
+    top: 140vh;
+    right: 50%;
+    animation: deco-animation-03 3.5s ease-in 0.2s infinite alternate forwards;
+}
+
+.deco-04 {
+    top: 230vh;
+}
 
 /*===================================
 *
@@ -173,7 +455,7 @@ footer {
     color: #ffffff;
 }
 
-i:hover {
+footer i:hover {
     color: #AF7D4A;
     cursor: pointer;
 }
