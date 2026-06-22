@@ -2,6 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet');
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Righteous&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Righteous&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
 @font-face {
     font-family: 'Lobster';
@@ -31,7 +34,7 @@
 }
 
 body {
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Playfair Display', sans-serif;
     font-size: 16px;
     background-color: var(--main-back-g);
     overflow-x: hidden;
@@ -142,8 +145,69 @@ nav {
 *======================================
 */
 
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+
+    gap: 8rem;
+}
+
+section {
+    background-color: var(--main-back-g);
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.logo-header {
+    font-size: 5rem;
+    text-align: center;
+    font-family: 'Bodoni';
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 7rem;
+
+    position: relative;
+    top: 100px;
+    line-height: 5rem;
+}
+
+.pre-logo-header{
+    font-size: 7rem;
+    position: relative;
+    left: -6rem;
+    font-family: 'Alex Brush';
+}
+
+.pre-header {
+    width: 100%;
+    height: 100px;
+    background: #080b12;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    margin-bottom: 5rem;
+    padding-top: 1.5rem;
+
+    position: relative;
+    top: -3rem;
+}
+
+.pre-header p {
+    color: var(--main-back-g);
+    font-family: 'Bodoni';
+    font-size: 1.5rem;
+    letter-spacing: 0.5rem;
+    text-align: center;
+}
+
 header {
-    background: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../Images/Danses-Patrimoniales-Ekang-SFE-.jpg);
+    background: url(../Images/Danses-Patrimoniales-Ekang-SFE-.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -152,8 +216,11 @@ header {
     align-items: center;
     justify-content: center;
 
-    height: 98vh;
-    width: 100%;
+    height: 70vh;
+    width: 70%;
+
+    position: relative;
+    left: 15rem;
 }
 
 header h1 {
@@ -203,29 +270,81 @@ header button i {
 
 /*===================================
 *
+*STYLE DE DES SIDES DRUMPS
+*
+*======================================
+*/
+
+.side-drumps {
+    width: 300px;
+    position: relative;
+    top: -7rem;
+    z-index: 5;
+}
+
+.side-drumps.drump-right {
+    transform: rotate(-30deg);
+}
+
+.side-drumps.drump-left {
+    transform: rotate(30deg);
+}
+
+/*===================================
+*
 *STYLE DE L'INTRO DE SECTION TOQUER PORTE
 * DE LA PAGE DE CEREMONIE
 *
 *======================================
 */
 
+#article-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    position: relative;
+    top: -4rem;
+}
+
+.picture01 {
+    background: url(../Images/Danses-Patrimoniales-Ekang-SFE-.jpg);
+    width: 1000px;
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    position: relative;
+    left: 6.5rem;
+}
+
 .introduction-dote {
     margin-top: 5rem;
+    width: 800px;
+    position: relative;
+    top: -8rem;
+    left: 200px;
+
+    border-top-right-radius: 2px;
+    border-top-left-radius: 2px;
 }
 
 .introduction-dote > h1 {
-    font-family: 'Righteous';
-    font-size: 6rem;
-    text-align: center;
-    color: #dda53c;
+    font-family: 'Bodoni';
+    font-size: 2rem;
+    text-align: left;
+    padding-left: 1rem;
+    padding-top: 2rem;
+    color: #080b12;
 }
 
 .introduction-dote > h1 + p {
-    margin-right: 8rem;
-    margin-left: 3rem;
+
+    margin-left: 1rem;
     margin-bottom: 3rem;
-    text-align: center;
-    font-size: 1.5rem;
+    text-align: justify;
+    font-size: 1.1rem;
+    line-height: 1.5rem;
 }
 
 /*===================================
@@ -237,26 +356,25 @@ header button i {
 */
 
 .toque-porte {
-    width: 90%;
-    margin-left: 3rem;
+    margin-left: 1rem;
     background: transparent;
     line-height: 1.8rem;
-    padding-top: 2rem;
-    padding-left: 1.8rem;
-    padding-right: 1.8rem;
-    padding-bottom: 1.8rem;
+    padding-top: 0.5rem;
+
+    padding-bottom: 0.1rem;
 }
 
 .toque-porte h1 {
-    font-family: 'Righteous';
-    text-align: center;
+    font-family: 'Bodoni';
+    font-size: 1.7rem;
+    text-align: left;
     font-weight: 700;
     margin-bottom: 1.5rem;
     color: #080b12db;
 }
 
 .toque-porte p {
-    font-family: 'Poppins';
+    font-family: 'Bodoni';
     font-size: 1.1rem;
     font-weight: 500;
     text-align: justify;
@@ -307,7 +425,6 @@ header button i {
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0px 2px 4px #1b1b1b59;
-    margin-left: 5rem;
     margin-top: 2rem;
     position: relative;
     transition: 1s;
@@ -323,31 +440,127 @@ header button i {
 
 
 .dote {
-    width: 90%;
-    margin-left: 3rem;
-    margin-top: 5rem;
+    margin-left: 1rem;
     background: transparent;
     line-height: 1.8rem;
     padding-top: 2rem;
-    padding-left: 1.8rem;
-    padding-right: 1.8rem;
-    padding-bottom: 1.8rem;
+    padding-bottom: 5rem;
+
+    border-bottom: solid #080b12;
 }
 
 .dote h1 {
-    font-family: 'Righteous';
-    text-align: center;
+    font-family: 'Bodoni';
+    text-align: left;
     font-weight: 700;
+    font-size: 1.7rem;
     margin-bottom: 1.5rem;
-    color: #dda53c;
+    color: #080b12;
 }
 
 .dote p {
-    font-family: 'Poppins';
+    font-family: 'Bodoni';
     font-size: 1.1rem;
     font-weight: 500;
     text-align: justify;
 }
+
+.citation-container {
+  display: flex;
+  align-items: center; 
+  margin: 20px 0;
+  font-family: 'Bodoni';
+}
+
+.guillemets {
+  font-size: 5rem;
+  font-weight: bold;
+  font-family: Georgia, serif; /* Les polices Serif font de plus jolis guillemets */
+  color: #333;
+  margin-right: 15px;
+  line-height: 1;
+
+  position: relative;
+  top: -1.5rem;
+}
+
+.contenu {
+  border-left: 2px solid #ccc; /* Crée la ligne verticale grise */
+  padding-left: 20px; /* Espace entre la ligne et le texte */
+}
+
+.contenu h1 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #222;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/*===================================
+*
+*STYLE DU ASIDE
+*
+*======================================
+*/
+
+.picture {
+    background: url('../Images/Drums_with_tribal_patterns_202606212153.jpeg');
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+
+aside {
+    background-color: #f0f0f0;
+    position: relative;
+    top: -4rem;
+    right: -4rem;
+    width: 350px;
+    padding-left: 2rem;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.categories {
+    position: relative;
+    text-align: center;
+    width: 80%;
+
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+
+    background-color: #080b12;
+    color: #ffffff;
+}
+
+.more-articles {
+    list-style: none;
+    line-height: 4rem;
+    font-family: 'Bodoni';
+    font-size: 1.2rem;
+}
+
+.more-articles a {
+    text-decoration: none;
+    color: #a66139;
+}
+
+/*===================================
+*
+*STYLE PRESENTQTIONS FINQLES
+*
+*======================================
+*/
+
+.presentation {
+    display: flex;
+}
+
+:picture
 
 /*===================================
 *

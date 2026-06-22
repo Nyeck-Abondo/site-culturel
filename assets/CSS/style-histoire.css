@@ -2,6 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet');
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Righteous&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Righteous&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
 @font-face {
     font-family: 'Lobster';
@@ -96,6 +99,71 @@ nav {
 .btn:hover {
     background: var(--Text-col-hovered);
     color: aliceblue;
+}
+
+/*===================================
+*
+*STYLE DE DES SIDES DRUMPS
+*
+*======================================
+*/
+
+.logo-header {
+    font-size: 5rem;
+    text-align: center;
+    font-family: 'Bodoni';
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 7rem;
+
+    position: relative;
+    top: 100px;
+    line-height: 5rem;
+}
+
+.pre-logo-header{
+    font-size: 7rem;
+    position: relative;
+    left: -6rem;
+    font-family: 'Alex Brush';
+}
+
+.pre-header {
+    width: 100%;
+    height: 100px;
+    background: #080b12;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    margin-bottom: 5rem;
+    padding-top: 1.5rem;
+
+    position: relative;
+    top: -3rem;
+}
+
+.pre-header p {
+    color: var(--main-back-g);
+    font-family: 'Bodoni';
+    font-size: 1.5rem;
+    letter-spacing: 0.5rem;
+    text-align: center;
+}
+
+.side-drumps {
+    width: 300px;
+    position: relative;
+    top: -7rem;
+    z-index: 5;
+}
+
+.side-drumps.drump-right {
+    transform: rotate(-30deg);
+}
+
+.side-drumps.drump-left {
+    transform: rotate(30deg);
 }
 
 /*===================================
